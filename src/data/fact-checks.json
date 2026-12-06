@@ -1,0 +1,906 @@
+{
+  "generatedAt": "2026-12-05T16:08:36.202Z",
+  "total": 97,
+  "verified": 42,
+  "founders": {
+    "harshil-mathur": {
+      "checked": 2,
+      "verified": 2,
+      "facts": [
+        {
+          "fact": "IIT Roorkee",
+          "kind": "school",
+          "verified": true,
+          "source": "https://www.ycombinator.com/companies/razorpay"
+        },
+        {
+          "fact": "Schlumberger",
+          "kind": "company",
+          "verified": true,
+          "source": "https://www.ycombinator.com/companies/razorpay"
+        }
+      ]
+    },
+    "shashank-kumar": {
+      "checked": 2,
+      "verified": 2,
+      "facts": [
+        {
+          "fact": "IIT Roorkee",
+          "kind": "school",
+          "verified": true,
+          "source": "https://www.ycombinator.com/companies/razorpay"
+        },
+        {
+          "fact": "Microsoft",
+          "kind": "company",
+          "verified": true,
+          "source": "https://www.ycombinator.com/companies/razorpay"
+        }
+      ]
+    },
+    "abhinav-asthana": {
+      "checked": 2,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "BITS Pilani",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "Yahoo",
+          "kind": "company",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Postman,_Inc."
+        }
+      ]
+    },
+    "ankit-sobti": {
+      "checked": 2,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "BITS Pilani",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "Yahoo",
+          "kind": "company",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Postman,_Inc."
+        }
+      ]
+    },
+    "abhijit-kane": {
+      "checked": 2,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "BITS Pilani",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "Yahoo",
+          "kind": "company",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Postman,_Inc."
+        }
+      ]
+    },
+    "ritesh-arora": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "IIT Bombay",
+          "kind": "school",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/BrowserStack"
+        }
+      ]
+    },
+    "nakul-aggarwal": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "IIT Bombay",
+          "kind": "school",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/BrowserStack"
+        }
+      ]
+    },
+    "aadit-palicha": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "Stanford University",
+          "kind": "school",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Zepto_(company)"
+        }
+      ]
+    },
+    "kaivalya-vohra": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "Stanford University",
+          "kind": "school",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Zepto_(company)"
+        }
+      ]
+    },
+    "lalit-keshre": {
+      "checked": 2,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Bombay",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "Flipkart",
+          "kind": "company",
+          "verified": false
+        }
+      ]
+    },
+    "harsh-jain-groww": {
+      "checked": 2,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Delhi",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "Flipkart",
+          "kind": "company",
+          "verified": false
+        }
+      ]
+    },
+    "neeraj-singh": {
+      "checked": 2,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Delhi",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "Flipkart",
+          "kind": "company",
+          "verified": false
+        }
+      ]
+    },
+    "ishan-bansal": {
+      "checked": 2,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "BITS Pilani",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "Flipkart",
+          "kind": "company",
+          "verified": false
+        }
+      ]
+    },
+    "vivek-raghavan": {
+      "checked": 3,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "IIT Delhi",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "Carnegie Mellon University",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "UIDAI (Aadhaar)",
+          "kind": "company",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Sarvam_AI"
+        }
+      ]
+    },
+    "pratyush-kumar": {
+      "checked": 5,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "IIT Bombay",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "ETH Zurich",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "IBM Research",
+          "kind": "company",
+          "verified": false
+        },
+        {
+          "fact": "Microsoft Research",
+          "kind": "company",
+          "verified": false
+        },
+        {
+          "fact": "AI4Bharat",
+          "kind": "company",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Sarvam_AI"
+        }
+      ]
+    },
+    "bhavish-aggarwal": {
+      "checked": 2,
+      "verified": 2,
+      "facts": [
+        {
+          "fact": "IIT Bombay",
+          "kind": "school",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Bhavish_Aggarwal"
+        },
+        {
+          "fact": "Microsoft Research",
+          "kind": "company",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Bhavish_Aggarwal"
+        }
+      ]
+    },
+    "tanmai-gopal": {
+      "checked": 1,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Madras",
+          "kind": "school",
+          "verified": false
+        }
+      ]
+    },
+    "rajoshi-ghosh": {
+      "checked": 0,
+      "verified": 0,
+      "facts": []
+    },
+    "krish-subramanian": {
+      "checked": 1,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "Zoho",
+          "kind": "company",
+          "verified": false
+        }
+      ]
+    },
+    "tarun-mehta": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "IIT Madras",
+          "kind": "school",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Ather_Energy"
+        }
+      ]
+    },
+    "swapnil-jain": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "IIT Madras",
+          "kind": "school",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Ather_Energy"
+        }
+      ]
+    },
+    "ankush-sachdeva": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "IIT Kanpur",
+          "kind": "school",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/ShareChat"
+        }
+      ]
+    },
+    "bhanu-pratap-singh": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "IIT Kanpur",
+          "kind": "school",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/ShareChat"
+        }
+      ]
+    },
+    "farid-ahsan": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "IIT Kanpur",
+          "kind": "school",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/ShareChat"
+        }
+      ]
+    },
+    "rohan-nayak": {
+      "checked": 1,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Delhi",
+          "kind": "school",
+          "verified": false
+        }
+      ]
+    },
+    "prateek-dixit": {
+      "checked": 1,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Delhi",
+          "kind": "school",
+          "verified": false
+        }
+      ]
+    },
+    "amrit-acharya": {
+      "checked": 2,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Madras",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "ITC",
+          "kind": "company",
+          "verified": false
+        }
+      ]
+    },
+    "srinath-ramakrishnan": {
+      "checked": 2,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Madras",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "ITC",
+          "kind": "company",
+          "verified": false
+        }
+      ]
+    },
+    "raviteja-dodda": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "IIT Kharagpur",
+          "kind": "school",
+          "verified": true,
+          "source": "https://www.moengage.com/about-us/"
+        }
+      ]
+    },
+    "yashwanth-kumar": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "IIT Kharagpur",
+          "kind": "school",
+          "verified": true,
+          "source": "https://www.moengage.com/about-us/"
+        }
+      ]
+    },
+    "abhinav-shashank": {
+      "checked": 1,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Kanpur",
+          "kind": "school",
+          "verified": false
+        }
+      ]
+    },
+    "kanav-hasija": {
+      "checked": 1,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Kanpur",
+          "kind": "school",
+          "verified": false
+        }
+      ]
+    },
+    "sandeep-gupta": {
+      "checked": 1,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Kanpur",
+          "kind": "school",
+          "verified": false
+        }
+      ]
+    },
+    "pawan-chandana": {
+      "checked": 2,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "IIT Kharagpur",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "ISRO",
+          "kind": "company",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+        }
+      ]
+    },
+    "naga-bharath-daka": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "ISRO",
+          "kind": "company",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+        }
+      ]
+    },
+    "awais-ahmed": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "BITS Pilani",
+          "kind": "school",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Pixxel"
+        }
+      ]
+    },
+    "kshitij-khandelwal": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "BITS Pilani",
+          "kind": "school",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Pixxel"
+        }
+      ]
+    },
+    "srinath-ravichandran": {
+      "checked": 0,
+      "verified": 0,
+      "facts": []
+    },
+    "moin-spm": {
+      "checked": 0,
+      "verified": 0,
+      "facts": []
+    },
+    "kunal-shah": {
+      "checked": 2,
+      "verified": 2,
+      "facts": [
+        {
+          "fact": "Wilson College, Mumbai",
+          "kind": "school",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Kunal_Shah"
+        },
+        {
+          "fact": "FreeCharge",
+          "kind": "company",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Kunal_Shah"
+        }
+      ]
+    },
+    "ravish-naresh": {
+      "checked": 2,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Kharagpur",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "Housing.com",
+          "kind": "company",
+          "verified": false
+        }
+      ]
+    },
+    "nithin-kamath": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "Reliance Money",
+          "kind": "company",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Nithin_Kamath"
+        }
+      ]
+    },
+    "naveen-tewari": {
+      "checked": 3,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Kanpur",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "Harvard Business School",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "McKinsey",
+          "kind": "company",
+          "verified": false
+        }
+      ]
+    },
+    "abhiraj-bhal": {
+      "checked": 3,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Kanpur",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "IIM Ahmedabad",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "Boston Consulting Group",
+          "kind": "company",
+          "verified": false
+        }
+      ]
+    },
+    "varun-khaitan": {
+      "checked": 2,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Kanpur",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "Boston Consulting Group",
+          "kind": "company",
+          "verified": false
+        }
+      ]
+    },
+    "raghav-chandra": {
+      "checked": 2,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Kanpur",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "Twitter",
+          "kind": "company",
+          "verified": false
+        }
+      ]
+    },
+    "sachin-bansal": {
+      "checked": 3,
+      "verified": 3,
+      "facts": [
+        {
+          "fact": "IIT Delhi",
+          "kind": "school",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Sachin_Bansal"
+        },
+        {
+          "fact": "Amazon",
+          "kind": "company",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Sachin_Bansal"
+        },
+        {
+          "fact": "Flipkart",
+          "kind": "company",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Sachin_Bansal"
+        }
+      ]
+    },
+    "mukesh-bansal": {
+      "checked": 3,
+      "verified": 3,
+      "facts": [
+        {
+          "fact": "IIT Kanpur",
+          "kind": "school",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Mukesh_Bansal"
+        },
+        {
+          "fact": "Myntra",
+          "kind": "company",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Mukesh_Bansal"
+        },
+        {
+          "fact": "Flipkart",
+          "kind": "company",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Mukesh_Bansal"
+        }
+      ]
+    },
+    "ankit-nagori": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "Flipkart",
+          "kind": "company",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Cult.fit"
+        }
+      ]
+    },
+    "vidit-aatrey": {
+      "checked": 3,
+      "verified": 2,
+      "facts": [
+        {
+          "fact": "IIT Delhi",
+          "kind": "school",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Meesho"
+        },
+        {
+          "fact": "ITC",
+          "kind": "company",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Meesho"
+        },
+        {
+          "fact": "InMobi",
+          "kind": "company",
+          "verified": false
+        }
+      ]
+    },
+    "sanjeev-barnwal": {
+      "checked": 2,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "IIT Delhi",
+          "kind": "school",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Meesho"
+        },
+        {
+          "fact": "Sony",
+          "kind": "company",
+          "verified": false
+        }
+      ]
+    },
+    "aravind-sanka": {
+      "checked": 1,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Kharagpur",
+          "kind": "school",
+          "verified": false
+        }
+      ]
+    },
+    "pavan-guntupalli": {
+      "checked": 2,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Kharagpur",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "Samsung",
+          "kind": "company",
+          "verified": false
+        }
+      ]
+    },
+    "mohit-kumar": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "Runnr",
+          "kind": "company",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Ultrahuman"
+        }
+      ]
+    },
+    "vatsal-singhal": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "Runnr",
+          "kind": "company",
+          "verified": true,
+          "source": "https://en.wikipedia.org/wiki/Ultrahuman"
+        }
+      ]
+    },
+    "chaitanya-peddi": {
+      "checked": 0,
+      "verified": 0,
+      "facts": []
+    },
+    "rohit-chennamaneni": {
+      "checked": 0,
+      "verified": 0,
+      "facts": []
+    },
+    "vasanth-kamath": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "IIT Kharagpur",
+          "kind": "school",
+          "verified": true,
+          "source": "https://www.smallcase.com/about"
+        }
+      ]
+    },
+    "anugrah-shrivastava": {
+      "checked": 1,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Kharagpur",
+          "kind": "school",
+          "verified": false
+        }
+      ]
+    },
+    "rohan-gupta": {
+      "checked": 1,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Kharagpur",
+          "kind": "school",
+          "verified": false
+        }
+      ]
+    },
+    "beerud-sheth": {
+      "checked": 4,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Bombay",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "MIT",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "Elance",
+          "kind": "company",
+          "verified": false
+        },
+        {
+          "fact": "Goldman Sachs",
+          "kind": "company",
+          "verified": false
+        }
+      ]
+    },
+    "kavitha-subramanian": {
+      "checked": 3,
+      "verified": 0,
+      "facts": [
+        {
+          "fact": "IIT Bombay",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "The Wharton School",
+          "kind": "school",
+          "verified": false
+        },
+        {
+          "fact": "McKinsey",
+          "kind": "company",
+          "verified": false
+        }
+      ]
+    },
+    "ravi-kumar-upstox": {
+      "checked": 0,
+      "verified": 0,
+      "facts": []
+    }
+  }
+}

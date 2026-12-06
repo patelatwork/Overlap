@@ -1,0 +1,227 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --paper: #f8f5ef;
+  --paper-2: #f1ece3;
+  --card: #fffdf9;
+  --ink: #1b1f2a;
+  --ink-2: #4a5061;
+  --ink-3: #8a8f9c;
+  --line: #e6dfd2;
+  --line-2: #d8cfbf;
+  --accent: #ff5a1f; /* signal orange: overlap moments */
+  --accent-soft: #ffe7dc;
+  --blue: #2f5bea;
+  --blue-soft: #e3e9fd;
+  --green: #18a058;
+  --green-soft: #ddf3e6;
+  --amber: #c98a06;
+  --amber-soft: #fbf0d3;
+  --red: #d93a3a;
+  --red-soft: #fbe2e2;
+  --shadow: 0 1px 0 rgba(27, 31, 42, 0.04), 0 8px 24px -12px rgba(27, 31, 42, 0.18);
+  --shadow-lg: 0 1px 0 rgba(27, 31, 42, 0.04), 0 24px 60px -24px rgba(27, 31, 42, 0.35);
+}
+
+.dark {
+  --paper: #11131a;
+  --paper-2: #171a23;
+  --card: #1a1d27;
+  --ink: #ece8df;
+  --ink-2: #b7b3aa;
+  --ink-3: #7d7a74;
+  --line: #2a2e3a;
+  --line-2: #363b49;
+  --accent: #ff6a33;
+  --accent-soft: #3a2117;
+  --blue: #7c9bff;
+  --blue-soft: #1d2540;
+  --green: #3ccf7f;
+  --green-soft: #153223;
+  --amber: #f0b43a;
+  --amber-soft: #3a2d10;
+  --red: #ff6b6b;
+  --red-soft: #3d1c1c;
+  --shadow: 0 1px 0 rgba(0, 0, 0, 0.3), 0 8px 24px -12px rgba(0, 0, 0, 0.6);
+  --shadow-lg: 0 24px 60px -24px rgba(0, 0, 0, 0.8);
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-paper-2: var(--paper-2);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
+  --color-line: var(--line);
+  --color-line-2: var(--line-2);
+  --color-accent: var(--accent);
+  --color-accent-soft: var(--accent-soft);
+  --color-blue: var(--blue);
+  --color-blue-soft: var(--blue-soft);
+  --color-green: var(--green);
+  --color-green-soft: var(--green-soft);
+  --color-amber: var(--amber);
+  --color-amber-soft: var(--amber-soft);
+  --color-red: var(--red);
+  --color-red-soft: var(--red-soft);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-serif);
+  --shadow-card: var(--shadow);
+  --shadow-lift: var(--shadow-lg);
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+/* paper grain */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.35;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.5  0 0 0 0 0.45  0 0 0 0 0.4  0 0 0 0.06 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+.dark body::before {
+  opacity: 0.5;
+}
+
+::selection {
+  background: var(--accent);
+  color: white;
+}
+
+.font-display {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+/* dotted rule used across the app */
+.rule-dots {
+  background-image: radial-gradient(circle, var(--line-2) 1px, transparent 1.2px);
+  background-size: 8px 8px;
+}
+
+/* form fields (meeting dialog, restore page) */
+.input {
+  width: 100%;
+  height: 2.25rem;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  padding: 0 0.75rem;
+  font-size: 13.5px;
+  color: var(--ink);
+  outline: none;
+  color-scheme: light dark;
+}
+textarea.input {
+  height: auto;
+}
+.input:focus {
+  border-color: var(--ink-3);
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+
+/* receipts underline */
+.claim {
+  border-radius: 4px;
+  transition: background 0.15s;
+  cursor: help;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+.claim-supported {
+  text-decoration-line: underline;
+  text-decoration-color: color-mix(in oklab, var(--green) 55%, transparent);
+}
+.claim-supported:hover,
+.claim-supported[data-active="true"] {
+  background: var(--green-soft);
+}
+.claim-unsupported {
+  text-decoration-line: underline;
+  text-decoration-style: wavy;
+  text-decoration-color: var(--red);
+}
+.claim-unsupported:hover,
+.claim-unsupported[data-active="true"] {
+  background: var(--red-soft);
+}
+.claim-neutral {
+  color: var(--ink-2);
+}
+
+kbd {
+  font-family: var(--font-geist-mono), monospace;
+  font-size: 0.7rem;
+  padding: 1px 5px;
+  border-radius: 5px;
+  border: 1px solid var(--line-2);
+  border-bottom-width: 2px;
+  background: var(--card);
+  color: var(--ink-2);
+}
+
+/* scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line-2) transparent;
+}
+
+@keyframes shimmer {
+  0% { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, var(--paper-2) 0px, var(--line) 80px, var(--paper-2) 160px);
+  background-size: 800px 100%;
+  animation: shimmer 1.4s infinite linear;
+  border-radius: 6px;
+}
+
+/* CSS entrance animations: content is visible without JS, and in reduced-motion mode */
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes underline-in {
+  from { text-decoration-color: transparent; }
+  to { text-decoration-color: color-mix(in oklab, var(--green) 55%, transparent); }
+}
+.fade-up { animation: fade-up 0.6s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.fade-in { animation: fade-in 0.5s ease both; }
+.underline-in {
+  text-decoration-line: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  animation: underline-in 0.6s ease both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .fade-up, .fade-in, .underline-in { animation-duration: 0.01ms !important; animation-delay: 0ms !important; }
+}
