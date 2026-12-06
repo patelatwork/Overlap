@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-05T15:52:14.364Z",
-  "founders": 63,
-  "domainsAcceptingMail": 63,
-  "ms": 13691,
+  "generatedAt": "2026-12-06T10:32:32.230Z",
+  "founders": 86,
+  "domainsAcceptingMail": 86,
+  "ms": 24812,
   "results": {
     "harshil-mathur": {
       "domain": {
@@ -14,22 +14,22 @@
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
-            "priority": 5,
-            "type": "MX"
-          },
-          {
             "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt4.aspmx.l.google.com",
-            "priority": 10,
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
             "type": "MX"
           },
           {
             "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           }
@@ -127,7 +127,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485920769
+      "checkedAt": 1796553127560
     },
     "shashank-kumar": {
       "domain": {
@@ -139,22 +139,22 @@
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
-            "priority": 5,
-            "type": "MX"
-          },
-          {
             "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt4.aspmx.l.google.com",
-            "priority": 10,
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
             "type": "MX"
           },
           {
             "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           }
@@ -252,7 +252,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485920828
+      "checkedAt": 1796553127614
     },
     "abhinav-asthana": {
       "domain": {
@@ -264,22 +264,22 @@
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
-            "priority": 5,
-            "type": "MX"
-          },
-          {
             "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt4.aspmx.l.google.com",
-            "priority": 10,
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
             "type": "MX"
           },
           {
             "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           }
@@ -377,7 +377,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485921037
+      "checkedAt": 1796553127836
     },
     "ankit-sobti": {
       "domain": {
@@ -389,22 +389,22 @@
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
-            "priority": 5,
-            "type": "MX"
-          },
-          {
             "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt4.aspmx.l.google.com",
-            "priority": 10,
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
             "type": "MX"
           },
           {
             "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           }
@@ -502,7 +502,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485921110
+      "checkedAt": 1796553127905
     },
     "abhijit-kane": {
       "domain": {
@@ -514,22 +514,22 @@
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
-            "priority": 5,
-            "type": "MX"
-          },
-          {
             "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt4.aspmx.l.google.com",
-            "priority": 10,
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
             "type": "MX"
           },
           {
             "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           }
@@ -627,7 +627,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485921164
+      "checkedAt": 1796553127970
     },
     "ritesh-arora": {
       "domain": {
@@ -757,7 +757,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485921287
+      "checkedAt": 1796553128079
     },
     "nakul-aggarwal": {
       "domain": {
@@ -887,7 +887,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485921351
+      "checkedAt": 1796553128142
     },
     "aadit-palicha": {
       "domain": {
@@ -992,7 +992,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485921448
+      "checkedAt": 1796553128253
     },
     "kaivalya-vohra": {
       "domain": {
@@ -1097,7 +1097,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485921511
+      "checkedAt": 1796553128311
     },
     "lalit-keshre": {
       "domain": {
@@ -1109,12 +1109,12 @@
             "type": "MX"
           },
           {
-            "exchange": "mailstream-bom.mxrecord.mx",
+            "exchange": "mailstream-eu1.mxrecord.io",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "mailstream-eu1.mxrecord.io",
+            "exchange": "mailstream-bom.mxrecord.mx",
             "priority": 5,
             "type": "MX"
           },
@@ -1124,12 +1124,12 @@
             "type": "MX"
           },
           {
-            "exchange": "mailstream-east.mxrecord.io",
+            "exchange": "mailstream-west.mxrecord.io",
             "priority": 20,
             "type": "MX"
           },
           {
-            "exchange": "mailstream-west.mxrecord.io",
+            "exchange": "mailstream-east.mxrecord.io",
             "priority": 20,
             "type": "MX"
           }
@@ -1227,7 +1227,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485921684
+      "checkedAt": 1796553130422
     },
     "harsh-jain-groww": {
       "domain": {
@@ -1239,12 +1239,12 @@
             "type": "MX"
           },
           {
-            "exchange": "mailstream-bom.mxrecord.mx",
+            "exchange": "mailstream-eu1.mxrecord.io",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "mailstream-eu1.mxrecord.io",
+            "exchange": "mailstream-bom.mxrecord.mx",
             "priority": 5,
             "type": "MX"
           },
@@ -1254,12 +1254,12 @@
             "type": "MX"
           },
           {
-            "exchange": "mailstream-east.mxrecord.io",
+            "exchange": "mailstream-west.mxrecord.io",
             "priority": 20,
             "type": "MX"
           },
           {
-            "exchange": "mailstream-west.mxrecord.io",
+            "exchange": "mailstream-east.mxrecord.io",
             "priority": 20,
             "type": "MX"
           }
@@ -1357,7 +1357,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485921763
+      "checkedAt": 1796553130484
     },
     "neeraj-singh": {
       "domain": {
@@ -1369,12 +1369,12 @@
             "type": "MX"
           },
           {
-            "exchange": "mailstream-bom.mxrecord.mx",
+            "exchange": "mailstream-eu1.mxrecord.io",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "mailstream-eu1.mxrecord.io",
+            "exchange": "mailstream-bom.mxrecord.mx",
             "priority": 5,
             "type": "MX"
           },
@@ -1384,12 +1384,12 @@
             "type": "MX"
           },
           {
-            "exchange": "mailstream-east.mxrecord.io",
+            "exchange": "mailstream-west.mxrecord.io",
             "priority": 20,
             "type": "MX"
           },
           {
-            "exchange": "mailstream-west.mxrecord.io",
+            "exchange": "mailstream-east.mxrecord.io",
             "priority": 20,
             "type": "MX"
           }
@@ -1487,7 +1487,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485921869
+      "checkedAt": 1796553130549
     },
     "ishan-bansal": {
       "domain": {
@@ -1499,12 +1499,12 @@
             "type": "MX"
           },
           {
-            "exchange": "mailstream-bom.mxrecord.mx",
+            "exchange": "mailstream-eu1.mxrecord.io",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "mailstream-eu1.mxrecord.io",
+            "exchange": "mailstream-bom.mxrecord.mx",
             "priority": 5,
             "type": "MX"
           },
@@ -1514,12 +1514,12 @@
             "type": "MX"
           },
           {
-            "exchange": "mailstream-east.mxrecord.io",
+            "exchange": "mailstream-west.mxrecord.io",
             "priority": 20,
             "type": "MX"
           },
           {
-            "exchange": "mailstream-west.mxrecord.io",
+            "exchange": "mailstream-east.mxrecord.io",
             "priority": 20,
             "type": "MX"
           }
@@ -1617,7 +1617,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485921940
+      "checkedAt": 1796553130614
     },
     "vivek-raghavan": {
       "domain": {
@@ -1722,7 +1722,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485922024
+      "checkedAt": 1796553130700
     },
     "pratyush-kumar": {
       "domain": {
@@ -1827,7 +1827,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485922088
+      "checkedAt": 1796553130762
     },
     "bhavish-aggarwal": {
       "domain": {
@@ -1839,22 +1839,22 @@
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
-            "priority": 5,
-            "type": "MX"
-          },
-          {
             "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt3.aspmx.l.google.com",
-            "priority": 10,
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
             "type": "MX"
           },
           {
             "exchange": "alt4.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt3.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           },
@@ -1957,7 +1957,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485922765
+      "checkedAt": 1796553131137
     },
     "tanmai-gopal": {
       "domain": {
@@ -2082,7 +2082,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485923465
+      "checkedAt": 1796553133221
     },
     "rajoshi-ghosh": {
       "domain": {
@@ -2207,7 +2207,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485923528
+      "checkedAt": 1796553133289
     },
     "krish-subramanian": {
       "domain": {
@@ -2219,22 +2219,22 @@
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
-            "priority": 5,
-            "type": "MX"
-          },
-          {
             "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt4.aspmx.l.google.com",
-            "priority": 10,
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
             "type": "MX"
           },
           {
             "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           }
@@ -2332,7 +2332,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485923693
+      "checkedAt": 1796553133483
     },
     "tarun-mehta": {
       "domain": {
@@ -2457,7 +2457,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485925810
+      "checkedAt": 1796553135615
     },
     "swapnil-jain": {
       "domain": {
@@ -2582,7 +2582,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485925874
+      "checkedAt": 1796553135678
     },
     "ankush-sachdeva": {
       "domain": {
@@ -2594,22 +2594,22 @@
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
-            "priority": 5,
-            "type": "MX"
-          },
-          {
             "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt4.aspmx.l.google.com",
-            "priority": 10,
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
             "type": "MX"
           },
           {
             "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           }
@@ -2707,7 +2707,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485925914
+      "checkedAt": 1796553135717
     },
     "bhanu-pratap-singh": {
       "domain": {
@@ -2719,22 +2719,22 @@
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
-            "priority": 5,
-            "type": "MX"
-          },
-          {
             "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt4.aspmx.l.google.com",
-            "priority": 10,
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
             "type": "MX"
           },
           {
             "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           }
@@ -2832,7 +2832,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485925929
+      "checkedAt": 1796553135730
     },
     "farid-ahsan": {
       "domain": {
@@ -2844,22 +2844,22 @@
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
-            "priority": 5,
-            "type": "MX"
-          },
-          {
             "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt4.aspmx.l.google.com",
-            "priority": 10,
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
             "type": "MX"
           },
           {
             "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           }
@@ -2957,7 +2957,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485925942
+      "checkedAt": 1796553135742
     },
     "rohan-nayak": {
       "domain": {
@@ -2969,22 +2969,22 @@
             "type": "MX"
           },
           {
-            "exchange": "alt1.aspmx.l.google.com",
-            "priority": 5,
-            "type": "MX"
-          },
-          {
             "exchange": "alt2.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt4.aspmx.l.google.com",
-            "priority": 10,
+            "exchange": "alt1.aspmx.l.google.com",
+            "priority": 5,
             "type": "MX"
           },
           {
             "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           }
@@ -3082,7 +3082,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485926078
+      "checkedAt": 1796553135853
     },
     "prateek-dixit": {
       "domain": {
@@ -3094,22 +3094,22 @@
             "type": "MX"
           },
           {
-            "exchange": "alt1.aspmx.l.google.com",
-            "priority": 5,
-            "type": "MX"
-          },
-          {
             "exchange": "alt2.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt4.aspmx.l.google.com",
-            "priority": 10,
+            "exchange": "alt1.aspmx.l.google.com",
+            "priority": 5,
             "type": "MX"
           },
           {
             "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           }
@@ -3207,7 +3207,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485926139
+      "checkedAt": 1796553135926
     },
     "amrit-acharya": {
       "domain": {
@@ -3332,7 +3332,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485926540
+      "checkedAt": 1796553136301
     },
     "srinath-ramakrishnan": {
       "domain": {
@@ -3377,19 +3377,19 @@
           "confidence": 67
         },
         {
-          "email": "srinath.ramakrishnan@zetwerk.com",
+          "email": "srinath.ramakkrushnan@zetwerk.com",
           "pattern": "{first}.{last}@{domain}",
           "prior": 48,
           "confidence": 53
         },
         {
-          "email": "sramakrishnan@zetwerk.com",
+          "email": "sramakkrushnan@zetwerk.com",
           "pattern": "{f}{last}@{domain}",
           "prior": 30,
           "confidence": 35
         },
         {
-          "email": "srinathramakrishnan@zetwerk.com",
+          "email": "srinathramakkrushnan@zetwerk.com",
           "pattern": "{first}{last}@{domain}",
           "prior": 24,
           "confidence": 29
@@ -3401,13 +3401,13 @@
           "confidence": 19
         },
         {
-          "email": "srinath_ramakrishnan@zetwerk.com",
+          "email": "srinath_ramakkrushnan@zetwerk.com",
           "pattern": "{first}_{last}@{domain}",
           "prior": 8,
           "confidence": 13
         },
         {
-          "email": "s.ramakrishnan@zetwerk.com",
+          "email": "s.ramakkrushnan@zetwerk.com",
           "pattern": "{f}.{last}@{domain}",
           "prior": 8,
           "confidence": 13
@@ -3429,7 +3429,7 @@
         {
           "label": "Generate candidates",
           "ok": true,
-          "detail": "8 common patterns for \"Srinath Ramakrishnan\""
+          "detail": "8 common patterns for \"Srinath Ramakkrushnan\""
         },
         {
           "label": "MX lookup",
@@ -3457,7 +3457,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485926783
+      "checkedAt": 1796553136421
     },
     "raviteja-dodda": {
       "domain": {
@@ -3479,12 +3479,12 @@
             "type": "MX"
           },
           {
-            "exchange": "alt3.aspmx.l.google.com",
+            "exchange": "alt4.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           },
           {
-            "exchange": "alt4.aspmx.l.google.com",
+            "exchange": "alt3.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           }
@@ -3582,7 +3582,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485926883
+      "checkedAt": 1796553136543
     },
     "yashwanth-kumar": {
       "domain": {
@@ -3604,12 +3604,12 @@
             "type": "MX"
           },
           {
-            "exchange": "alt3.aspmx.l.google.com",
+            "exchange": "alt4.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           },
           {
-            "exchange": "alt4.aspmx.l.google.com",
+            "exchange": "alt3.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           }
@@ -3707,7 +3707,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485926948
+      "checkedAt": 1796553136598
     },
     "abhinav-shashank": {
       "domain": {
@@ -3817,7 +3817,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485927079
+      "checkedAt": 1796553136822
     },
     "kanav-hasija": {
       "domain": {
@@ -3927,7 +3927,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485927148
+      "checkedAt": 1796553136893
     },
     "sandeep-gupta": {
       "domain": {
@@ -4037,7 +4037,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485927216
+      "checkedAt": 1796553136987
     },
     "pawan-chandana": {
       "domain": {
@@ -4152,7 +4152,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485927471
+      "checkedAt": 1796553137233
     },
     "naga-bharath-daka": {
       "domain": {
@@ -4267,7 +4267,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485927590
+      "checkedAt": 1796553137349
     },
     "awais-ahmed": {
       "domain": {
@@ -4372,7 +4372,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485927690
+      "checkedAt": 1796553137451
     },
     "kshitij-khandelwal": {
       "domain": {
@@ -4477,7 +4477,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485927754
+      "checkedAt": 1796553137519
     },
     "srinath-ravichandran": {
       "domain": {
@@ -4499,12 +4499,12 @@
             "type": "MX"
           },
           {
-            "exchange": "alt3.aspmx.l.google.com",
+            "exchange": "alt4.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           },
           {
-            "exchange": "alt4.aspmx.l.google.com",
+            "exchange": "alt3.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           }
@@ -4602,7 +4602,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485927909
+      "checkedAt": 1796553137643
     },
     "moin-spm": {
       "domain": {
@@ -4624,12 +4624,12 @@
             "type": "MX"
           },
           {
-            "exchange": "alt3.aspmx.l.google.com",
+            "exchange": "alt4.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           },
           {
-            "exchange": "alt4.aspmx.l.google.com",
+            "exchange": "alt3.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           }
@@ -4727,7 +4727,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485927923
+      "checkedAt": 1796553137653
     },
     "kunal-shah": {
       "domain": {
@@ -4832,7 +4832,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485928050
+      "checkedAt": 1796553137771
     },
     "ravish-naresh": {
       "domain": {
@@ -4942,7 +4942,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485928177
+      "checkedAt": 1796553137885
     },
     "nithin-kamath": {
       "domain": {
@@ -4954,22 +4954,22 @@
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
-            "priority": 5,
-            "type": "MX"
-          },
-          {
             "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "aspmx2.googlemail.com",
-            "priority": 10,
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
             "type": "MX"
           },
           {
             "exchange": "aspmx3.googlemail.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "aspmx2.googlemail.com",
             "priority": 10,
             "type": "MX"
           }
@@ -5067,7 +5067,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485928214
+      "checkedAt": 1796553137929
     },
     "naveen-tewari": {
       "domain": {
@@ -5172,7 +5172,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485928619
+      "checkedAt": 1796553138037
     },
     "abhiraj-bhal": {
       "domain": {
@@ -5184,12 +5184,12 @@
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
+            "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt1.aspmx.l.google.com",
+            "exchange": "alt2.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
@@ -5297,7 +5297,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485930713
+      "checkedAt": 1796553140156
     },
     "varun-khaitan": {
       "domain": {
@@ -5309,12 +5309,12 @@
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
+            "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt1.aspmx.l.google.com",
+            "exchange": "alt2.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
@@ -5422,7 +5422,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485930779
+      "checkedAt": 1796553140223
     },
     "raghav-chandra": {
       "domain": {
@@ -5434,12 +5434,12 @@
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
+            "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt1.aspmx.l.google.com",
+            "exchange": "alt2.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
@@ -5547,7 +5547,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485930864
+      "checkedAt": 1796553140286
     },
     "sachin-bansal": {
       "domain": {
@@ -5579,12 +5579,12 @@
             "type": "MX"
           },
           {
-            "exchange": "aspmx2.googlemail.com",
+            "exchange": "inbound-smtp.us-east-1.amazonaws.com",
             "priority": 10,
             "type": "MX"
           },
           {
-            "exchange": "inbound-smtp.us-east-1.amazonaws.com",
+            "exchange": "aspmx2.googlemail.com",
             "priority": 10,
             "type": "MX"
           },
@@ -5687,7 +5687,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485933017
+      "checkedAt": 1796553142394
     },
     "mukesh-bansal": {
       "domain": {
@@ -5792,7 +5792,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485933103
+      "checkedAt": 1796553142508
     },
     "ankit-nagori": {
       "domain": {
@@ -5897,7 +5897,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485933166
+      "checkedAt": 1796553142588
     },
     "vidit-aatrey": {
       "domain": {
@@ -6022,7 +6022,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485933272
+      "checkedAt": 1796553142697
     },
     "sanjeev-barnwal": {
       "domain": {
@@ -6147,7 +6147,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485933331
+      "checkedAt": 1796553142761
     },
     "aravind-sanka": {
       "domain": {
@@ -6159,13 +6159,18 @@
             "type": "MX"
           },
           {
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
             "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
-            "priority": 5,
+            "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
             "type": "MX"
           },
           {
@@ -6175,11 +6180,6 @@
           },
           {
             "exchange": "inbound-smtp.eu-west-1.amazonaws.com",
-            "priority": 10,
-            "type": "MX"
-          },
-          {
-            "exchange": "alt3.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           }
@@ -6277,7 +6277,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485933370
+      "checkedAt": 1796553142804
     },
     "pavan-guntupalli": {
       "domain": {
@@ -6289,13 +6289,18 @@
             "type": "MX"
           },
           {
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
             "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
-            "priority": 5,
+            "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
             "type": "MX"
           },
           {
@@ -6305,11 +6310,6 @@
           },
           {
             "exchange": "inbound-smtp.eu-west-1.amazonaws.com",
-            "priority": 10,
-            "type": "MX"
-          },
-          {
-            "exchange": "alt3.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           }
@@ -6407,7 +6407,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485933391
+      "checkedAt": 1796553142816
     },
     "mohit-kumar": {
       "domain": {
@@ -6419,12 +6419,12 @@
             "type": "MX"
           },
           {
-            "exchange": "alt1.aspmx.l.google.com",
+            "exchange": "alt2.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
+            "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
@@ -6537,7 +6537,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485933503
+      "checkedAt": 1796553142902
     },
     "vatsal-singhal": {
       "domain": {
@@ -6549,12 +6549,12 @@
             "type": "MX"
           },
           {
-            "exchange": "alt1.aspmx.l.google.com",
+            "exchange": "alt2.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
+            "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
@@ -6667,7 +6667,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485933561
+      "checkedAt": 1796553142964
     },
     "chaitanya-peddi": {
       "domain": {
@@ -6772,7 +6772,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485933642
+      "checkedAt": 1796553143046
     },
     "rohit-chennamaneni": {
       "domain": {
@@ -6877,7 +6877,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485933697
+      "checkedAt": 1796553143102
     },
     "vasanth-kamath": {
       "domain": {
@@ -6889,22 +6889,22 @@
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
-            "priority": 5,
-            "type": "MX"
-          },
-          {
             "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt4.aspmx.l.google.com",
-            "priority": 10,
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
             "type": "MX"
           },
           {
             "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           }
@@ -7002,7 +7002,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485933855
+      "checkedAt": 1796553143219
     },
     "anugrah-shrivastava": {
       "domain": {
@@ -7014,22 +7014,22 @@
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
-            "priority": 5,
-            "type": "MX"
-          },
-          {
             "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt4.aspmx.l.google.com",
-            "priority": 10,
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
             "type": "MX"
           },
           {
             "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           }
@@ -7127,7 +7127,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485933980
+      "checkedAt": 1796553143292
     },
     "rohan-gupta": {
       "domain": {
@@ -7139,22 +7139,22 @@
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
-            "priority": 5,
-            "type": "MX"
-          },
-          {
             "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt4.aspmx.l.google.com",
-            "priority": 10,
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
             "type": "MX"
           },
           {
             "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
             "priority": 10,
             "type": "MX"
           }
@@ -7252,7 +7252,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485934053
+      "checkedAt": 1796553143420
     },
     "beerud-sheth": {
       "domain": {
@@ -7377,7 +7377,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485934160
+      "checkedAt": 1796553143740
     },
     "kavitha-subramanian": {
       "domain": {
@@ -7389,12 +7389,12 @@
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
+            "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt1.aspmx.l.google.com",
+            "exchange": "alt2.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
@@ -7502,7 +7502,7 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485934303
+      "checkedAt": 1796553143896
     },
     "ravi-kumar-upstox": {
       "domain": {
@@ -7514,12 +7514,12 @@
             "type": "MX"
           },
           {
-            "exchange": "alt2.aspmx.l.google.com",
+            "exchange": "alt1.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
           {
-            "exchange": "alt1.aspmx.l.google.com",
+            "exchange": "alt2.aspmx.l.google.com",
             "priority": 5,
             "type": "MX"
           },
@@ -7627,7 +7627,2822 @@
           "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
         }
       ],
-      "checkedAt": 1796485934364
+      "checkedAt": 1796553143965
+    },
+    "sridhar-vembu": {
+      "domain": {
+        "domain": "zoho.com",
+        "mx": [
+          {
+            "exchange": "smtpin.zoho.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "smtpin2.zoho.com",
+            "priority": 20,
+            "type": "MX"
+          },
+          {
+            "exchange": "smtpin3.zoho.com",
+            "priority": 50,
+            "type": "MX"
+          }
+        ],
+        "provider": "zoho",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "sridhar@zoho.com",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "sridhar.vembu@zoho.com",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "svembu@zoho.com",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "sridharvembu@zoho.com",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "sridharv@zoho.com",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "sridhar_vembu@zoho.com",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "s.vembu@zoho.com",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@zoho.com",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "sridhar@zoho.com",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Sridhar Vembu\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "3 mail server(s) · zoho"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553144064
+    },
+    "girish-mathrubootham": {
+      "domain": {
+        "domain": "freshworks.com",
+        "mx": [
+          {
+            "exchange": "aspmx.l.google.com",
+            "priority": 1,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt1.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "aspmx2.googlemail.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "aspmx3.googlemail.com",
+            "priority": 10,
+            "type": "MX"
+          }
+        ],
+        "provider": "google",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "girish@freshworks.com",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "girish.mathrubootham@freshworks.com",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "gmathrubootham@freshworks.com",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "girishmathrubootham@freshworks.com",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "girishm@freshworks.com",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "girish_mathrubootham@freshworks.com",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "g.mathrubootham@freshworks.com",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@freshworks.com",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "girish@freshworks.com",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Girish Mathrubootham\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "5 mail server(s) · google"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553144173
+    },
+    "sriharsha-majety": {
+      "domain": {
+        "domain": "swiggy.com",
+        "mx": [
+          {
+            "exchange": "aspmx.l.google.com",
+            "priority": 1,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt1.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "inbound-smtp.us-east-1.amazonaws.com",
+            "priority": 10,
+            "type": "MX"
+          }
+        ],
+        "provider": "google",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "sriharsha@swiggy.com",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "sriharsha.majety@swiggy.com",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "smajety@swiggy.com",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "sriharshamajety@swiggy.com",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "sriharsham@swiggy.com",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "sriharsha_majety@swiggy.com",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "s.majety@swiggy.com",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@swiggy.com",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "sriharsha@swiggy.com",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Sriharsha Majety\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "6 mail server(s) · google"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553144257
+    },
+    "nandan-reddy": {
+      "domain": {
+        "domain": "swiggy.com",
+        "mx": [
+          {
+            "exchange": "aspmx.l.google.com",
+            "priority": 1,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt1.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "inbound-smtp.us-east-1.amazonaws.com",
+            "priority": 10,
+            "type": "MX"
+          }
+        ],
+        "provider": "google",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "nandan@swiggy.com",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "nandan.reddy@swiggy.com",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "nreddy@swiggy.com",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "nandanreddy@swiggy.com",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "nandanr@swiggy.com",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "nandan_reddy@swiggy.com",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "n.reddy@swiggy.com",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@swiggy.com",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "nandan@swiggy.com",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Nandan Reddy\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "6 mail server(s) · google"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553144311
+    },
+    "deepinder-goyal": {
+      "domain": {
+        "domain": "zomato.com",
+        "mx": [
+          {
+            "exchange": "aspmx.l.google.com",
+            "priority": 1,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt1.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          }
+        ],
+        "provider": "google",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "deepinder@zomato.com",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "deepinder.goyal@zomato.com",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "dgoyal@zomato.com",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "deepindergoyal@zomato.com",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "deepinderg@zomato.com",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "deepinder_goyal@zomato.com",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "d.goyal@zomato.com",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@zomato.com",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "deepinder@zomato.com",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Deepinder Goyal\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "5 mail server(s) · google"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553144421
+    },
+    "falguni-nayar": {
+      "domain": {
+        "domain": "nykaa.com",
+        "mx": [
+          {
+            "exchange": "mxb-00a39001.gslb.pphosted.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "mxa-00a39001.gslb.pphosted.com",
+            "priority": 10,
+            "type": "MX"
+          }
+        ],
+        "provider": "other",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "falguni@nykaa.com",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "falguni.nayar@nykaa.com",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "fnayar@nykaa.com",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "falguninayar@nykaa.com",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "falgunin@nykaa.com",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "falguni_nayar@nykaa.com",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "f.nayar@nykaa.com",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@nykaa.com",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "falguni@nykaa.com",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Falguni Nayar\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "2 mail server(s) · mxb-00a39001.gslb.pphosted.com"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553144532
+    },
+    "peyush-bansal": {
+      "domain": {
+        "domain": "lenskart.com",
+        "mx": [
+          {
+            "exchange": "mxa-00ac8d01.gslb.pphosted.com",
+            "priority": 0,
+            "type": "MX"
+          },
+          {
+            "exchange": "mxb-00ac8d01.gslb.pphosted.com",
+            "priority": 0,
+            "type": "MX"
+          }
+        ],
+        "provider": "other",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "peyush@lenskart.com",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "peyush.bansal@lenskart.com",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "pbansal@lenskart.com",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "peyushbansal@lenskart.com",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "peyushb@lenskart.com",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "peyush_bansal@lenskart.com",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "p.bansal@lenskart.com",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@lenskart.com",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "peyush@lenskart.com",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Peyush Bansal\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "2 mail server(s) · mxa-00ac8d01.gslb.pphosted.com"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553146711
+    },
+    "sameer-nigam": {
+      "domain": {
+        "domain": "phonepe.com",
+        "mx": [
+          {
+            "exchange": "aspmx.l.google.com",
+            "priority": 1,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt1.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          }
+        ],
+        "provider": "google",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "sameer@phonepe.com",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "sameer.nigam@phonepe.com",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "snigam@phonepe.com",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "sameernigam@phonepe.com",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "sameern@phonepe.com",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "sameer_nigam@phonepe.com",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "s.nigam@phonepe.com",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@phonepe.com",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "sameer@phonepe.com",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Sameer Nigam\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "5 mail server(s) · google"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553146969
+    },
+    "rahul-chari": {
+      "domain": {
+        "domain": "phonepe.com",
+        "mx": [
+          {
+            "exchange": "aspmx.l.google.com",
+            "priority": 1,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt1.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          }
+        ],
+        "provider": "google",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "rahul@phonepe.com",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "rahul.chari@phonepe.com",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "rchari@phonepe.com",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "rahulchari@phonepe.com",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "rahulc@phonepe.com",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "rahul_chari@phonepe.com",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "r.chari@phonepe.com",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@phonepe.com",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "rahul@phonepe.com",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Rahul Chari\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "5 mail server(s) · google"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553147078
+    },
+    "asish-mohapatra": {
+      "domain": {
+        "domain": "ofbusiness.com",
+        "mx": [
+          {
+            "exchange": "aspmx.l.google.com",
+            "priority": 1,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt1.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "aspmx3.googlemail.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "aspmx2.googlemail.com",
+            "priority": 10,
+            "type": "MX"
+          }
+        ],
+        "provider": "google",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "asish@ofbusiness.com",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "asish.mohapatra@ofbusiness.com",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "amohapatra@ofbusiness.com",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "asishmohapatra@ofbusiness.com",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "asishm@ofbusiness.com",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "asish_mohapatra@ofbusiness.com",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "a.mohapatra@ofbusiness.com",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@ofbusiness.com",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "asish@ofbusiness.com",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Asish Mohapatra\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "5 mail server(s) · google"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553147119
+    },
+    "ruchi-kalra": {
+      "domain": {
+        "domain": "ofbusiness.com",
+        "mx": [
+          {
+            "exchange": "aspmx.l.google.com",
+            "priority": 1,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt1.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "aspmx3.googlemail.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "aspmx2.googlemail.com",
+            "priority": 10,
+            "type": "MX"
+          }
+        ],
+        "provider": "google",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "ruchi@ofbusiness.com",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "ruchi.kalra@ofbusiness.com",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "rkalra@ofbusiness.com",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "ruchikalra@ofbusiness.com",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "ruchik@ofbusiness.com",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "ruchi_kalra@ofbusiness.com",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "r.kalra@ofbusiness.com",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@ofbusiness.com",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "ruchi@ofbusiness.com",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Ruchi Kalra\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "5 mail server(s) · google"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553147132
+    },
+    "neha-singh": {
+      "domain": {
+        "domain": "tracxn.com",
+        "mx": [
+          {
+            "exchange": "aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt1.aspmx.l.google.com",
+            "priority": 20,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 30,
+            "type": "MX"
+          },
+          {
+            "exchange": "aspmx2.googlemail.com",
+            "priority": 40,
+            "type": "MX"
+          },
+          {
+            "exchange": "aspmx3.googlemail.com",
+            "priority": 50,
+            "type": "MX"
+          }
+        ],
+        "provider": "google",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "neha@tracxn.com",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "neha.singh@tracxn.com",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "nsingh@tracxn.com",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "nehasingh@tracxn.com",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "nehas@tracxn.com",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "neha_singh@tracxn.com",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "n.singh@tracxn.com",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@tracxn.com",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "neha@tracxn.com",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Neha Singh\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "5 mail server(s) · google"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553147195
+    },
+    "abhishek-goyal": {
+      "domain": {
+        "domain": "tracxn.com",
+        "mx": [
+          {
+            "exchange": "aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt1.aspmx.l.google.com",
+            "priority": 20,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 30,
+            "type": "MX"
+          },
+          {
+            "exchange": "aspmx2.googlemail.com",
+            "priority": 40,
+            "type": "MX"
+          },
+          {
+            "exchange": "aspmx3.googlemail.com",
+            "priority": 50,
+            "type": "MX"
+          }
+        ],
+        "provider": "google",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "abhishek@tracxn.com",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "abhishek.goyal@tracxn.com",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "agoyal@tracxn.com",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "abhishekgoyal@tracxn.com",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "abhishekg@tracxn.com",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "abhishek_goyal@tracxn.com",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "a.goyal@tracxn.com",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@tracxn.com",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "abhishek@tracxn.com",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Abhishek Goyal\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "5 mail server(s) · google"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553147207
+    },
+    "vimal-kumar": {
+      "domain": {
+        "domain": "juspay.in",
+        "mx": [
+          {
+            "exchange": "aspmx.l.google.com",
+            "priority": 1,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt1.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "aspmx2.googlemail.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "aspmx3.googlemail.com",
+            "priority": 10,
+            "type": "MX"
+          }
+        ],
+        "provider": "google",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "vimal@juspay.in",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "vimal.kumar@juspay.in",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "vkumar@juspay.in",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "vimalkumar@juspay.in",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "vimalk@juspay.in",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "vimal_kumar@juspay.in",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "v.kumar@juspay.in",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@juspay.in",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "vimal@juspay.in",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Vimal Kumar\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "5 mail server(s) · google"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553147241
+    },
+    "prukalpa-sankar": {
+      "domain": {
+        "domain": "atlan.com",
+        "mx": [
+          {
+            "exchange": "aspmx.l.google.com",
+            "priority": 1,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt1.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          }
+        ],
+        "provider": "google",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "prukalpa@atlan.com",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "prukalpa.sankar@atlan.com",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "psankar@atlan.com",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "prukalpasankar@atlan.com",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "prukalpas@atlan.com",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "prukalpa_sankar@atlan.com",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "p.sankar@atlan.com",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@atlan.com",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "prukalpa@atlan.com",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Prukalpa Sankar\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "5 mail server(s) · google"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553149360
+    },
+    "varun-banka": {
+      "domain": {
+        "domain": "atlan.com",
+        "mx": [
+          {
+            "exchange": "aspmx.l.google.com",
+            "priority": 1,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt1.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          }
+        ],
+        "provider": "google",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "varun@atlan.com",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "varun.banka@atlan.com",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "vbanka@atlan.com",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "varunbanka@atlan.com",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "varunb@atlan.com",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "varun_banka@atlan.com",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "v.banka@atlan.com",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@atlan.com",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "varun@atlan.com",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Varun Banka\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "5 mail server(s) · google"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553149429
+    },
+    "gaurav-munjal": {
+      "domain": {
+        "domain": "unacademy.com",
+        "mx": [
+          {
+            "exchange": "aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt1.aspmx.l.google.com",
+            "priority": 20,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 30,
+            "type": "MX"
+          },
+          {
+            "exchange": "aspmx2.googlemail.com",
+            "priority": 40,
+            "type": "MX"
+          },
+          {
+            "exchange": "aspmx3.googlemail.com",
+            "priority": 50,
+            "type": "MX"
+          }
+        ],
+        "provider": "google",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "gaurav@unacademy.com",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "gaurav.munjal@unacademy.com",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "gmunjal@unacademy.com",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "gauravmunjal@unacademy.com",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "gauravm@unacademy.com",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "gaurav_munjal@unacademy.com",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "g.munjal@unacademy.com",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@unacademy.com",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "gaurav@unacademy.com",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Gaurav Munjal\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "5 mail server(s) · google"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553149552
+    },
+    "roman-saini": {
+      "domain": {
+        "domain": "unacademy.com",
+        "mx": [
+          {
+            "exchange": "aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt1.aspmx.l.google.com",
+            "priority": 20,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 30,
+            "type": "MX"
+          },
+          {
+            "exchange": "aspmx2.googlemail.com",
+            "priority": 40,
+            "type": "MX"
+          },
+          {
+            "exchange": "aspmx3.googlemail.com",
+            "priority": 50,
+            "type": "MX"
+          }
+        ],
+        "provider": "google",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "roman@unacademy.com",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "roman.saini@unacademy.com",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "rsaini@unacademy.com",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "romansaini@unacademy.com",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "romans@unacademy.com",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "roman_saini@unacademy.com",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "r.saini@unacademy.com",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@unacademy.com",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "roman@unacademy.com",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Roman Saini\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "5 mail server(s) · google"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553149828
+    },
+    "hemesh-singh": {
+      "domain": {
+        "domain": "unacademy.com",
+        "mx": [
+          {
+            "exchange": "aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt1.aspmx.l.google.com",
+            "priority": 20,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 30,
+            "type": "MX"
+          },
+          {
+            "exchange": "aspmx2.googlemail.com",
+            "priority": 40,
+            "type": "MX"
+          },
+          {
+            "exchange": "aspmx3.googlemail.com",
+            "priority": 50,
+            "type": "MX"
+          }
+        ],
+        "provider": "google",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "hemesh@unacademy.com",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "hemesh.singh@unacademy.com",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "hsingh@unacademy.com",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "hemeshsingh@unacademy.com",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "hemeshs@unacademy.com",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "hemesh_singh@unacademy.com",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "h.singh@unacademy.com",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@unacademy.com",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "hemesh@unacademy.com",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Hemesh Singh\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "5 mail server(s) · google"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553149883
+    },
+    "alakh-pandey": {
+      "domain": {
+        "domain": "pw.live",
+        "mx": [
+          {
+            "exchange": "aspmx.l.google.com",
+            "priority": 1,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt1.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "inbound.mailersend.net",
+            "priority": 10,
+            "type": "MX"
+          }
+        ],
+        "provider": "google",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "alakh@pw.live",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "alakh.pandey@pw.live",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "apandey@pw.live",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "alakhpandey@pw.live",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "alakhp@pw.live",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "alakh_pandey@pw.live",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "a.pandey@pw.live",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@pw.live",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "alakh@pw.live",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Alakh Pandey\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "6 mail server(s) · google"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553151986
+    },
+    "prateek-maheshwari": {
+      "domain": {
+        "domain": "pw.live",
+        "mx": [
+          {
+            "exchange": "aspmx.l.google.com",
+            "priority": 1,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt2.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt1.aspmx.l.google.com",
+            "priority": 5,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt3.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "alt4.aspmx.l.google.com",
+            "priority": 10,
+            "type": "MX"
+          },
+          {
+            "exchange": "inbound.mailersend.net",
+            "priority": 10,
+            "type": "MX"
+          }
+        ],
+        "provider": "google",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "prateek@pw.live",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "prateek.maheshwari@pw.live",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "pmaheshwari@pw.live",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "prateekmaheshwari@pw.live",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "prateekm@pw.live",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "prateek_maheshwari@pw.live",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "p.maheshwari@pw.live",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@pw.live",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "prateek@pw.live",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Prateek Maheshwari\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "6 mail server(s) · google"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553152052
+    },
+    "srikanth-velamakanni": {
+      "domain": {
+        "domain": "fractal.ai",
+        "mx": [
+          {
+            "exchange": "fractal-ai.mail.protection.outlook.com",
+            "priority": 0,
+            "type": "MX"
+          }
+        ],
+        "provider": "microsoft",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "srikanth@fractal.ai",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "srikanth.velamakanni@fractal.ai",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "svelamakanni@fractal.ai",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "srikanthvelamakanni@fractal.ai",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "srikanthv@fractal.ai",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "srikanth_velamakanni@fractal.ai",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "s.velamakanni@fractal.ai",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@fractal.ai",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "srikanth@fractal.ai",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Srikanth Velamakanni\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "1 mail server(s) · microsoft"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553152162
+    },
+    "pranay-agrawal": {
+      "domain": {
+        "domain": "fractal.ai",
+        "mx": [
+          {
+            "exchange": "fractal-ai.mail.protection.outlook.com",
+            "priority": 0,
+            "type": "MX"
+          }
+        ],
+        "provider": "microsoft",
+        "spf": true,
+        "dmarc": true,
+        "acceptsMail": true
+      },
+      "candidates": [
+        {
+          "email": "pranay@fractal.ai",
+          "pattern": "{first}@{domain}",
+          "prior": 62,
+          "confidence": 67
+        },
+        {
+          "email": "pranay.agrawal@fractal.ai",
+          "pattern": "{first}.{last}@{domain}",
+          "prior": 48,
+          "confidence": 53
+        },
+        {
+          "email": "pagrawal@fractal.ai",
+          "pattern": "{f}{last}@{domain}",
+          "prior": 30,
+          "confidence": 35
+        },
+        {
+          "email": "pranayagrawal@fractal.ai",
+          "pattern": "{first}{last}@{domain}",
+          "prior": 24,
+          "confidence": 29
+        },
+        {
+          "email": "pranaya@fractal.ai",
+          "pattern": "{first}{l}@{domain}",
+          "prior": 14,
+          "confidence": 19
+        },
+        {
+          "email": "pranay_agrawal@fractal.ai",
+          "pattern": "{first}_{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "p.agrawal@fractal.ai",
+          "pattern": "{f}.{last}@{domain}",
+          "prior": 8,
+          "confidence": 13
+        },
+        {
+          "email": "founder@fractal.ai",
+          "pattern": "founder@{domain}",
+          "prior": 4,
+          "confidence": 9
+        }
+      ],
+      "best": {
+        "email": "pranay@fractal.ai",
+        "pattern": "{first}@{domain}",
+        "prior": 62,
+        "confidence": 67
+      },
+      "steps": [
+        {
+          "label": "Generate candidates",
+          "ok": true,
+          "detail": "8 common patterns for \"Pranay Agrawal\""
+        },
+        {
+          "label": "MX lookup",
+          "ok": true,
+          "detail": "1 mail server(s) · microsoft"
+        },
+        {
+          "label": "SPF record",
+          "ok": true,
+          "detail": "Sender policy published"
+        },
+        {
+          "label": "DMARC record",
+          "ok": true,
+          "detail": "DMARC policy published"
+        },
+        {
+          "label": "Pattern signal",
+          "ok": false,
+          "detail": "No published address; using priors"
+        },
+        {
+          "label": "SMTP mailbox probe",
+          "ok": false,
+          "detail": "Skipped: port 25 is blocked on serverless hosts. Done by a paid verifier at scale (see doc)"
+        }
+      ],
+      "checkedAt": 1796553152230
     }
   }
 }

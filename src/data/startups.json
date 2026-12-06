@@ -167,6 +167,10 @@
           {
             "label": "Postman: About",
             "url": "https://www.postman.com/company/about-postman/"
+          },
+          {
+            "label": "YourStory: Abhinav Asthana and Postman (2017)",
+            "url": "https://yourstory.com/2017/07/techie-tuesdays-abhinav-asthana-postman"
           }
         ]
       },
@@ -176,7 +180,8 @@
         "role": "Co-founder & CTO",
         "education": [
           {
-            "school": "BITS Pilani"
+            "school": "Indian School of Business",
+            "degree": "MBA"
           }
         ],
         "experience": [
@@ -189,7 +194,7 @@
           "apis",
           "developer experience"
         ],
-        "bio": "BITS Pilani alum and ex-Yahoo engineer; co-founded Postman and leads engineering.",
+        "bio": "Met Abhinav Asthana while both were engineers at Yahoo; ISB alum who co-founded Postman and led it as CTO.",
         "links": {
           "linkedin": "https://www.linkedin.com/in/ankitsobti/"
         },
@@ -201,6 +206,14 @@
           {
             "label": "Postman: About",
             "url": "https://www.postman.com/company/about-postman/"
+          },
+          {
+            "label": "Inc42: Ankit Sobti",
+            "url": "https://inc42.com/person/ankit-sobti/"
+          },
+          {
+            "label": "YourStory: Abhinav Asthana and Postman (2017)",
+            "url": "https://yourstory.com/2017/07/techie-tuesdays-abhinav-asthana-postman"
           }
         ]
       },
@@ -210,7 +223,9 @@
         "role": "Co-founder",
         "education": [
           {
-            "school": "BITS Pilani"
+            "school": "BITS Hyderabad",
+            "degree": "Dual degree",
+            "field": "Computer Science & Economics"
           }
         ],
         "experience": [
@@ -223,7 +238,7 @@
           "apis",
           "developer experience"
         ],
-        "bio": "Third BITS Pilani co-founder of Postman; previously an engineer at Yahoo.",
+        "bio": "BITS Hyderabad alum who worked with Abhinav Asthana on BITS 360 and at Yahoo; co-founded Postman and led product.",
         "links": {},
         "sources": [
           {
@@ -233,6 +248,10 @@
           {
             "label": "Postman: About",
             "url": "https://www.postman.com/company/about-postman/"
+          },
+          {
+            "label": "YourStory: Abhijit Kane, Postman (2019)",
+            "url": "https://yourstory.com/2019/11/abhijit-kane-startup-postman-vmware-walmart-labs-adobe"
           }
         ]
       }
@@ -483,6 +502,14 @@
           {
             "label": "Groww: About",
             "url": "https://groww.in/about-us"
+          },
+          {
+            "label": "Groww: founders' journey",
+            "url": "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
+          },
+          {
+            "label": "IIT Bombay alumni award: Lalit Keshre",
+            "url": "https://acr.iitbombay.org/awards/mr-lalit-keshre/"
           }
         ]
       },
@@ -511,6 +538,10 @@
           {
             "label": "Groww: About",
             "url": "https://groww.in/about-us"
+          },
+          {
+            "label": "Groww: founders' journey",
+            "url": "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
           }
         ]
       },
@@ -520,7 +551,9 @@
         "role": "Co-founder & CTO",
         "education": [
           {
-            "school": "IIT Delhi"
+            "school": "ITM Gwalior",
+            "degree": "B.E.",
+            "field": "Information Technology"
           }
         ],
         "experience": [
@@ -533,12 +566,16 @@
           "investing",
           "engineering"
         ],
-        "bio": "IIT Delhi alum and ex-Flipkart engineer; co-founded Groww and leads technology.",
+        "bio": "ITM Gwalior graduate and ex-Flipkart engineer; co-founded Groww and leads technology.",
         "links": {},
         "sources": [
           {
             "label": "Groww: About",
             "url": "https://groww.in/about-us"
+          },
+          {
+            "label": "Groww: founders' journey",
+            "url": "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
           }
         ]
       },
@@ -567,6 +604,10 @@
           {
             "label": "Groww: About",
             "url": "https://groww.in/about-us"
+          },
+          {
+            "label": "Groww: founders' journey",
+            "url": "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
           }
         ]
       }
@@ -619,6 +660,9 @@
           {
             "company": "UIDAI (Aadhaar)",
             "title": "Chief Product Manager"
+          },
+          {
+            "company": "Magma Design Automation"
           }
         ],
         "city": "Bengaluru",
@@ -627,7 +671,7 @@
           "indian languages",
           "ai"
         ],
-        "bio": "IIT Delhi and CMU PhD; spent over a decade building Aadhaar at UIDAI before co-founding Sarvam.",
+        "bio": "IIT Delhi graduate with a Carnegie Mellon PhD; built EDA companies (one acquired by Magma) and spent over a decade on Aadhaar at UIDAI before co-founding Sarvam.",
         "links": {},
         "sources": [
           {
@@ -636,7 +680,15 @@
           },
           {
             "label": "Sarvam: About",
-            "url": "https://www.sarvam.ai/about"
+            "url": "https://www.sarvam.ai/about-us"
+          },
+          {
+            "label": "India Speakers Bureau: Dr Vivek Raghavan",
+            "url": "https://www.indiaspeakersbureau.in/speakers/dr-vivek-raghavan"
+          },
+          {
+            "label": "Free Press Journal: Who is Vivek Raghavan",
+            "url": "https://www.freepressjournal.in/business/who-is-vivek-raghavan-the-sarvam-ai-co-founder-named-among-times-100-most-influential-leaders-in-ai"
           }
         ]
       },
@@ -683,7 +735,11 @@
           },
           {
             "label": "Sarvam: About",
-            "url": "https://www.sarvam.ai/about"
+            "url": "https://www.sarvam.ai/about-us"
+          },
+          {
+            "label": "Digit: Who is Pratyush Kumar",
+            "url": "https://www.digit.in/news/general/who-is-pratyush-kumar-how-sarvam-ai-is-outpacing-google-gemini-and-chatgpt-in-india-under-his-leadership.html"
           }
         ]
       }
@@ -691,7 +747,7 @@
     "sources": [
       {
         "label": "Sarvam: About",
-        "url": "https://www.sarvam.ai/about"
+        "url": "https://www.sarvam.ai/about-us"
       },
       {
         "label": "Wikipedia: Sarvam AI",
@@ -818,6 +874,10 @@
           {
             "label": "Hasura: About",
             "url": "https://hasura.io/about/"
+          },
+          {
+            "label": "IIT Madras alumni: Tanmai Gopal on Hasura",
+            "url": "https://acr.iitm.ac.in/iitm_in_news/iit-madras-alumnus-and-techie-tanmai-gopal-on-launching-hasura-as-an-open-source-engine-reaching-100m-downloads-in-two-years"
           }
         ]
       },
@@ -880,7 +940,10 @@
         "education": [],
         "experience": [
           {
-            "company": "Zoho"
+            "company": "Cognizant"
+          },
+          {
+            "company": "TCS"
           }
         ],
         "city": "Chennai",
@@ -888,12 +951,16 @@
           "saas",
           "subscriptions"
         ],
-        "bio": "Co-founded Chargebee in Chennai with three colleagues from Zoho and TCS.",
+        "bio": "Worked at MatexNet, TCS and Cognizant before co-founding Chargebee in Chennai with co-founders who came from Zoho.",
         "links": {},
         "sources": [
           {
             "label": "Chargebee: Company",
             "url": "https://www.chargebee.com/company/"
+          },
+          {
+            "label": "Insight Partners: How Krish Subramanian built Chargebee",
+            "url": "https://www.insightpartners.com/ideas/how-krish-subramanian-built-global-saas-unicorn-chargebee-out-of-india/"
           }
         ]
       }
@@ -1129,7 +1196,8 @@
         "role": "Co-founder & CEO",
         "education": [
           {
-            "school": "IIT Delhi"
+            "school": "IIT Kharagpur",
+            "field": "Mechanical Engineering"
           }
         ],
         "experience": [],
@@ -1139,12 +1207,16 @@
           "content",
           "consumer"
         ],
-        "bio": "IIT Delhi alum; co-founded Pocket FM with fellow IIT Delhi graduates.",
+        "bio": "IIT Kharagpur alum; co-founded Pocket FM in 2018 with batchmate Nishanth KS and Prateek Dixit, and runs it as CEO.",
         "links": {},
         "sources": [
           {
             "label": "Wikipedia: Pocket FM",
             "url": "https://en.wikipedia.org/wiki/Pocket_FM"
+          },
+          {
+            "label": "YourStory: How Pocket FM cracked audio (2024)",
+            "url": "https://yourstory.com/2024/04/how-pocket-fm-cracked-audio-entertainment-rohan-nayak-interview"
           }
         ]
       },
@@ -1154,21 +1226,36 @@
         "role": "Co-founder & CTO",
         "education": [
           {
-            "school": "IIT Delhi"
+            "school": "IIIT Allahabad",
+            "degree": "B.Tech"
           }
         ],
-        "experience": [],
+        "experience": [
+          {
+            "company": "Flipkart"
+          },
+          {
+            "company": "Grofers"
+          },
+          {
+            "company": "Hike"
+          }
+        ],
         "city": "Bengaluru",
         "interests": [
           "audio",
           "engineering"
         ],
-        "bio": "IIT Delhi alum; co-founded Pocket FM and leads technology.",
+        "bio": "IIIT Allahabad graduate who was a developer and tech lead at Flipkart, Grofers and Hike before co-founding Pocket FM as CTO.",
         "links": {},
         "sources": [
           {
             "label": "Wikipedia: Pocket FM",
             "url": "https://en.wikipedia.org/wiki/Pocket_FM"
+          },
+          {
+            "label": "Analytics Insight: Prateek Dixit",
+            "url": "https://www.analyticsinsight.net/author/prateek-dixit"
           }
         ]
       }
@@ -1223,12 +1310,16 @@
           "manufacturing",
           "supply chain"
         ],
-        "bio": "IIT Madras alum who worked at ITC before co-founding Zetwerk with Srinath Ramakrishnan.",
+        "bio": "IIT Madras alum who worked at ITC before co-founding Zetwerk with Srinath Ramakkrushnan.",
         "links": {},
         "sources": [
           {
             "label": "Zetwerk",
             "url": "https://www.zetwerk.com/"
+          },
+          {
+            "label": "YourStory: The Turning Point, Zetwerk (2021)",
+            "url": "https://yourstory.com/2021/09/the-turning-point-zetwerk-saas-to-marketplace-b2b-unicorn"
           }
         ]
       },
@@ -1244,6 +1335,9 @@
         "experience": [
           {
             "company": "ITC"
+          },
+          {
+            "company": "BlackBuck"
           }
         ],
         "city": "Bengaluru",
@@ -1251,12 +1345,20 @@
           "manufacturing",
           "operations"
         ],
-        "bio": "IIT Madras alum and ex-ITC; co-founded Zetwerk.",
+        "bio": "IIT Madras alum who worked alongside Amrit Acharya at ITC, then at BlackBuck, before co-founding Zetwerk.",
         "links": {},
         "sources": [
           {
             "label": "Zetwerk",
             "url": "https://www.zetwerk.com/"
+          },
+          {
+            "label": "YourStory: The Turning Point, Zetwerk (2021)",
+            "url": "https://yourstory.com/2021/09/the-turning-point-zetwerk-saas-to-marketplace-b2b-unicorn"
+          },
+          {
+            "label": "Inc42: Zetwerk UDRHP key executives",
+            "url": "https://inc42.com/buzz/zetwerk-udrhp-a-look-at-shareholding-pattern-key-executives/"
           }
         ]
       }
@@ -1381,7 +1483,8 @@
         "role": "Co-founder & CEO",
         "education": [
           {
-            "school": "IIT Kanpur"
+            "school": "IIT Kharagpur",
+            "field": "Mechanical Engineering"
           }
         ],
         "experience": [],
@@ -1390,12 +1493,16 @@
           "healthcare",
           "data"
         ],
-        "bio": "IIT Kanpur alum; co-founded Innovaccer with two IIT Kanpur peers.",
+        "bio": "IIT Kharagpur alum; co-founded Innovaccer with batchmate Kanav Hasija and Sandeep Gupta, and runs it as CEO.",
         "links": {},
         "sources": [
           {
             "label": "Wikipedia: Innovaccer",
             "url": "https://en.wikipedia.org/wiki/Innovaccer"
+          },
+          {
+            "label": "WestBridge: Abhinav Shashank",
+            "url": "https://westbridgecap.com/people/founder/abhinav-shashank"
           }
         ]
       },
@@ -1405,7 +1512,12 @@
         "role": "Co-founder",
         "education": [
           {
-            "school": "IIT Kanpur"
+            "school": "IIT Kharagpur"
+          },
+          {
+            "school": "University of New Hampshire",
+            "degree": "Master's",
+            "field": "Patent law"
           }
         ],
         "experience": [],
@@ -1414,12 +1526,16 @@
           "healthcare",
           "product"
         ],
-        "bio": "IIT Kanpur alum; co-founded Innovaccer.",
+        "bio": "IIT Kharagpur alum with a master's in patent law; co-founded Innovaccer and leads product.",
         "links": {},
         "sources": [
           {
             "label": "Wikipedia: Innovaccer",
             "url": "https://en.wikipedia.org/wiki/Innovaccer"
+          },
+          {
+            "label": "WestBridge: Kanav Hasija",
+            "url": "https://westbridgecap.com/people/founder/kanav-hasija"
           }
         ]
       },
@@ -1429,21 +1545,30 @@
         "role": "Co-founder",
         "education": [
           {
-            "school": "IIT Kanpur"
+            "school": "IIM Ahmedabad",
+            "degree": "MBA"
           }
         ],
-        "experience": [],
+        "experience": [
+          {
+            "company": "Ingersoll Rand"
+          }
+        ],
         "city": "Noida",
         "interests": [
           "healthcare",
           "operations"
         ],
-        "bio": "IIT Kanpur alum; co-founded Innovaccer.",
+        "bio": "IIM Ahmedabad MBA who worked at Ingersoll Rand before co-founding Innovaccer, where he is COO.",
         "links": {},
         "sources": [
           {
             "label": "Wikipedia: Innovaccer",
             "url": "https://en.wikipedia.org/wiki/Innovaccer"
+          },
+          {
+            "label": "WestBridge: Sandeep Gupta",
+            "url": "https://westbridgecap.com/people/founder/sandeep-gupta"
           }
         ]
       }
@@ -1504,6 +1629,10 @@
           {
             "label": "Wikipedia: Skyroot Aerospace",
             "url": "https://en.wikipedia.org/wiki/Skyroot_Aerospace"
+          },
+          {
+            "label": "Outlook Business: Pawan Chandana",
+            "url": "https://www.outlookbusiness.com/news/pawan-chandana-the-iit-graduate-who-left-isro-to-build-indias-first-private-orbital-rocket"
           }
         ]
       },
@@ -1794,7 +1923,8 @@
         "role": "Co-founder & CEO",
         "education": [
           {
-            "school": "IIT Kharagpur"
+            "school": "IIT Bombay",
+            "degree": "B.Tech"
           }
         ],
         "experience": [
@@ -1808,7 +1938,7 @@
           "msme",
           "fintech"
         ],
-        "bio": "IIT Kharagpur alum and co-founder of Housing.com; started Khatabook in 2019.",
+        "bio": "IIT Bombay alum and co-founder/COO of Housing.com; started Khatabook in 2019.",
         "links": {
           "x": "https://x.com/ravishnaresh"
         },
@@ -1816,6 +1946,14 @@
           {
             "label": "Y Combinator: Khatabook",
             "url": "https://www.ycombinator.com/companies/khatabook"
+          },
+          {
+            "label": "Peak XV Surge: Khatabook",
+            "url": "https://surge.peakxv.com/companies/khatabook"
+          },
+          {
+            "label": "DNA: Ravish Naresh and Khatabook",
+            "url": "https://www.dnaindia.com/business/report-meet-man-ravish-naresh-who-built-rs-45000000000-company-with-ms-dhoni-s-help-his-business-is-khatabook-3105470"
           }
         ]
       }
@@ -1952,6 +2090,14 @@
           {
             "label": "Wikipedia: InMobi",
             "url": "https://en.wikipedia.org/wiki/InMobi"
+          },
+          {
+            "label": "IIT Kanpur alumni: Naveen Tewari",
+            "url": "https://iitk.ac.in/dora/profile/naveen-tewari"
+          },
+          {
+            "label": "YourStory: Naveen Tewari profile (2021)",
+            "url": "https://yourstory.com/2021/01/how-a-kanpur-boy-built-two-unicorns-inmobi-glance-naveen-tewari-profile"
           }
         ]
       }
@@ -2018,6 +2164,10 @@
           {
             "label": "Wikipedia: Urban Company",
             "url": "https://en.wikipedia.org/wiki/Urban_Company"
+          },
+          {
+            "label": "The Brand Hopper: Urban Company story",
+            "url": "https://thebrandhopper.com/featured-startups/urban-company-story-history-business-model-funding-growth/"
           }
         ]
       },
@@ -2048,6 +2198,10 @@
           {
             "label": "Wikipedia: Urban Company",
             "url": "https://en.wikipedia.org/wiki/Urban_Company"
+          },
+          {
+            "label": "IIT Kanpur alumni: Varun Khaitan",
+            "url": "https://iitk.ac.in/dora/profile/varun-khaitan"
           }
         ]
       },
@@ -2057,8 +2211,8 @@
         "role": "Co-founder & CTO",
         "education": [
           {
-            "school": "IIT Kanpur",
-            "degree": "B.Tech"
+            "school": "UC Berkeley",
+            "field": "Computer Science"
           }
         ],
         "experience": [
@@ -2072,12 +2226,20 @@
           "engineering",
           "marketplaces"
         ],
-        "bio": "IIT Kanpur alum and former Twitter engineer; co-founded Urban Company and leads technology.",
+        "bio": "UC Berkeley graduate and former Twitter engineer; co-founded Urban Company and leads technology and product.",
         "links": {},
         "sources": [
           {
             "label": "Wikipedia: Urban Company",
             "url": "https://en.wikipedia.org/wiki/Urban_Company"
+          },
+          {
+            "label": "YourStory: The Turning Point, Urban Company (2021)",
+            "url": "https://yourstory.com/2021/06/the-turning-point-home-services-startup-urban-company"
+          },
+          {
+            "label": "The Brand Hopper: Urban Company story",
+            "url": "https://thebrandhopper.com/featured-startups/urban-company-story-history-business-model-funding-growth/"
           }
         ]
       }
@@ -2311,6 +2473,10 @@
           {
             "label": "Wikipedia: Meesho",
             "url": "https://en.wikipedia.org/wiki/Meesho"
+          },
+          {
+            "label": "Outlook Business: Vidit Aatrey and Meesho",
+            "url": "https://www.outlookbusiness.com/start-up/taking-bharats-business-to-india-6594"
           }
         ]
       },
@@ -2340,6 +2506,10 @@
           {
             "label": "Wikipedia: Meesho",
             "url": "https://en.wikipedia.org/wiki/Meesho"
+          },
+          {
+            "label": "YourStory: Sanjeev Barnwal (2019)",
+            "url": "https://yourstory.com/2019/07/techie-tuesday-sanjeev-barnwal-meesho-facebook"
           }
         ]
       }
@@ -2381,20 +2551,30 @@
         "role": "Co-founder",
         "education": [
           {
-            "school": "IIT Kharagpur"
+            "school": "IIT Bhubaneswar",
+            "field": "Mechanical Engineering"
           }
         ],
-        "experience": [],
+        "experience": [
+          {
+            "company": "Flipkart",
+            "title": "Ekart logistics"
+          }
+        ],
         "city": "Bengaluru",
         "interests": [
           "mobility"
         ],
-        "bio": "IIT Kharagpur alum; co-founded Rapido with Pavan Guntupalli and Rishikesh SR.",
+        "bio": "IIT Bhubaneswar alum who worked in Flipkart's Ekart logistics arm; co-founded Rapido with school friend Pavan Guntupalli and Rishikesh SR.",
         "links": {},
         "sources": [
           {
             "label": "Wikipedia: Rapido",
             "url": "https://en.wikipedia.org/wiki/Rapido_(company)"
+          },
+          {
+            "label": "StartupTalky: Aravind Sanka",
+            "url": "https://startuptalky.com/aravind-sanka-success-story/"
           }
         ]
       },
@@ -2423,6 +2603,10 @@
           {
             "label": "Wikipedia: Rapido",
             "url": "https://en.wikipedia.org/wiki/Rapido_(company)"
+          },
+          {
+            "label": "WestBridge: Pavan Guntupalli",
+            "url": "https://westbridgecap.com/people/founder/pavan-guntupalli"
           }
         ]
       }
@@ -2658,6 +2842,10 @@
           {
             "label": "smallcase: About",
             "url": "https://www.smallcase.com/about"
+          },
+          {
+            "label": "Entrepreneur India: smallcase founders",
+            "url": "https://www.entrepreneur.com/en-in/entrepreneurs/smallcase-is-a-new-way-of-investing-in-stock-market/345821"
           }
         ]
       },
@@ -2682,6 +2870,10 @@
           {
             "label": "smallcase: About",
             "url": "https://www.smallcase.com/about"
+          },
+          {
+            "label": "Entrepreneur India: smallcase founders",
+            "url": "https://www.entrepreneur.com/en-in/entrepreneurs/smallcase-is-a-new-way-of-investing-in-stock-market/345821"
           }
         ]
       }
@@ -2739,7 +2931,10 @@
             "title": "Co-founder"
           },
           {
-            "company": "Goldman Sachs"
+            "company": "Citibank"
+          },
+          {
+            "company": "Merrill Lynch"
           }
         ],
         "city": "San Francisco",
@@ -2747,12 +2942,16 @@
           "conversational ai",
           "messaging"
         ],
-        "bio": "IIT Bombay and MIT alum; co-founded Elance (now Upwork) before Gupshup.",
+        "bio": "IIT Bombay and MIT alum; traded on Wall Street at Citibank and Merrill Lynch, then co-founded Elance (now Upwork) before Gupshup.",
         "links": {},
         "sources": [
           {
             "label": "Wikipedia: Gupshup",
             "url": "https://en.wikipedia.org/wiki/Gupshup"
+          },
+          {
+            "label": "IIT Bombay alumni award: Beerud Sheth",
+            "url": "https://acr.iitbombay.org/awards/mr-beerud-sheth/"
           }
         ]
       }
@@ -2818,6 +3017,10 @@
           {
             "label": "Upstox: About",
             "url": "https://upstox.com/about/"
+          },
+          {
+            "label": "Zee Business: Kavitha Subramanian interview",
+            "url": "https://www.zeebiz.com/zeebiz-exclusive/interviews/news-upstox-kavitha-subramanian-co-founder-on-fintech-future-growth-plans-ipo-equity-participation-investing-trend-financial-awareness-women-investors-267943"
           }
         ]
       },
@@ -2846,6 +3049,1106 @@
       {
         "label": "Upstox: About",
         "url": "https://upstox.com/about/"
+      }
+    ]
+  },
+  {
+    "id": "zoho",
+    "name": "Zoho",
+    "domain": "zoho.com",
+    "oneLiner": "Business software suite built in India without venture money",
+    "description": "55+ cloud apps (CRM, mail, books, people, creator) used by 100M+ users; R&D and offices spread into rural Tamil Nadu.",
+    "sectors": [
+      "saas"
+    ],
+    "stage": "bootstrapped",
+    "founded": 1996,
+    "city": "Chennai",
+    "lastRaise": "Bootstrapped",
+    "hiringUrl": "https://www.zoho.com/careers/",
+    "stack": [
+      "Java",
+      "JavaScript"
+    ],
+    "whyWorkHere": "Builds its own stack end to end, from data centres to apps; long-term, profit-first culture.",
+    "founders": [
+      {
+        "links": {},
+        "interests": [
+          "rural development",
+          "R&D",
+          "bootstrapping"
+        ],
+        "education": [
+          {
+            "school": "IIT Madras",
+            "degree": "B.Tech",
+            "field": "Electrical Engineering"
+          },
+          {
+            "school": "Princeton University",
+            "degree": "PhD"
+          }
+        ],
+        "experience": [
+          {
+            "company": "Qualcomm",
+            "title": "Engineer"
+          }
+        ],
+        "id": "sridhar-vembu",
+        "name": "Sridhar Vembu",
+        "role": "Co-founder & Chief Scientist",
+        "city": "Tenkasi",
+        "bio": "IIT Madras and Princeton PhD who worked at Qualcomm before co-founding AdventNet (now Zoho) in 1996; never took outside funding.",
+        "sources": [
+          {
+            "label": "Position Is Everything: Sridhar Vembu profile",
+            "url": "https://www.positioniseverything.net/sridhar-vembu-studied-at-princeton-before-building-zoho-in-india/"
+          },
+          {
+            "label": "Wikipedia: Sridhar Vembu",
+            "url": "https://en.wikipedia.org/wiki/Sridhar_Vembu"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Zoho: About us",
+        "url": "https://www.zoho.com/aboutus.html"
+      }
+    ]
+  },
+  {
+    "id": "freshworks",
+    "name": "Freshworks",
+    "domain": "freshworks.com",
+    "oneLiner": "Customer-service and IT-service software, started in Chennai",
+    "description": "Freshdesk, Freshservice and Freshsales for mid-market companies worldwide; the first Indian SaaS company to list on Nasdaq (2021).",
+    "sectors": [
+      "saas",
+      "ai"
+    ],
+    "stage": "public",
+    "founded": 2010,
+    "city": "Chennai",
+    "lastRaise": "Nasdaq IPO (2021)",
+    "hiringUrl": "https://careers.freshworks.com/",
+    "stack": [
+      "Ruby on Rails",
+      "Java",
+      "React",
+      "AWS"
+    ],
+    "whyWorkHere": "The playbook for global SaaS from India; big engineering base in Chennai and Bengaluru.",
+    "founders": [
+      {
+        "links": {},
+        "interests": [
+          "saas",
+          "founders",
+          "football"
+        ],
+        "education": [],
+        "experience": [
+          {
+            "company": "Zoho",
+            "title": "VP Product Management (ManageEngine)"
+          }
+        ],
+        "id": "girish-mathrubootham",
+        "name": "Girish Mathrubootham",
+        "role": "Founder & Executive Chairman",
+        "city": "Chennai",
+        "bio": "Spent about a decade at Zoho (then AdventNet), ending as VP of Product Management at ManageEngine, before starting Freshdesk in 2010.",
+        "sources": [
+          {
+            "label": "Freshworks: The Freshdesk story",
+            "url": "https://www.freshworks.com/freshdesk/general/the-freshdesk-story-blog"
+          },
+          {
+            "label": "YourStory: The Turning Point, Freshworks (2019)",
+            "url": "https://yourstory.com/2019/11/turning-point-freshworks-chennai-saas-startup-girish-mathrubootham"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Freshworks: The Freshdesk story",
+        "url": "https://www.freshworks.com/freshdesk/general/the-freshdesk-story-blog"
+      }
+    ]
+  },
+  {
+    "id": "swiggy",
+    "name": "Swiggy",
+    "domain": "swiggy.com",
+    "oneLiner": "Food delivery and Instamart quick commerce",
+    "description": "On-demand food delivery, Instamart groceries in minutes, and Dineout across hundreds of Indian cities; listed in 2024.",
+    "sectors": [
+      "commerce",
+      "consumer"
+    ],
+    "stage": "public",
+    "founded": 2014,
+    "city": "Bengaluru",
+    "lastRaise": "IPO (2024)",
+    "hiringUrl": "https://careers.swiggy.com/",
+    "stack": [
+      "Go",
+      "Java",
+      "Kotlin",
+      "AWS"
+    ],
+    "whyWorkHere": "Hard logistics and real-time systems problems at national scale.",
+    "founders": [
+      {
+        "links": {},
+        "interests": [
+          "logistics",
+          "consumer",
+          "quick commerce"
+        ],
+        "education": [
+          {
+            "school": "BITS Pilani",
+            "degree": "BE + MSc",
+            "field": "Electrical & Electronics / Physics"
+          },
+          {
+            "school": "IIM Calcutta",
+            "degree": "PGDM"
+          }
+        ],
+        "experience": [
+          {
+            "company": "Nomura",
+            "title": "Investment banking"
+          }
+        ],
+        "id": "sriharsha-majety",
+        "name": "Sriharsha Majety",
+        "role": "Co-founder, MD & Group CEO",
+        "city": "Bengaluru",
+        "bio": "BITS Pilani and IIM Calcutta alum who started in investment banking at Nomura, then co-founded Bundl and pivoted it into Swiggy in 2014.",
+        "sources": [
+          {
+            "label": "DNA: Sriharsha Majety",
+            "url": "https://www.dnaindia.com/business/report-meet-sriharsha-majety-iim-alumnus-founder-and-ceo-of-rs-87500-crore-company-swiggy-bits-pilani-bundle-3027698"
+          },
+          {
+            "label": "IIM Calcutta archives: Sriharsha Majety",
+            "url": "https://iimc-archives.iimcal.ac.in/items/show/3588"
+          }
+        ]
+      },
+      {
+        "links": {},
+        "interests": [
+          "product",
+          "consumer"
+        ],
+        "education": [
+          {
+            "school": "BITS Pilani",
+            "degree": "MSc",
+            "field": "Physics"
+          }
+        ],
+        "experience": [],
+        "id": "nandan-reddy",
+        "name": "Nandan Reddy",
+        "role": "Co-founder & Head of Innovation",
+        "city": "Bengaluru",
+        "bio": "BITS Pilani physics graduate, two years junior to Sriharsha; co-founded Swiggy and works on new bets.",
+        "sources": [
+          {
+            "label": "Outlook Business: Nandan Reddy",
+            "url": "https://www.outlookbusiness.com/topic/nandan-reddy"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Swiggy",
+        "url": "https://en.wikipedia.org/wiki/Swiggy"
+      }
+    ]
+  },
+  {
+    "id": "zomato",
+    "name": "Zomato (Eternal)",
+    "domain": "zomato.com",
+    "oneLiner": "Food delivery; parent Eternal also runs Blinkit and District",
+    "description": "Restaurant discovery turned food-delivery leader; the listed parent Eternal also owns Blinkit (quick commerce), District and Hyperpure.",
+    "sectors": [
+      "consumer",
+      "commerce"
+    ],
+    "stage": "public",
+    "founded": 2008,
+    "city": "Gurugram",
+    "lastRaise": "IPO (2021)",
+    "hiringUrl": "https://www.zomato.com/careers",
+    "stack": [
+      "Go",
+      "PHP",
+      "React",
+      "AWS"
+    ],
+    "whyWorkHere": "Ships fast across several businesses at once; known for strong product and design.",
+    "founders": [
+      {
+        "links": {},
+        "interests": [
+          "consumer",
+          "quick commerce",
+          "longevity"
+        ],
+        "education": [
+          {
+            "school": "IIT Delhi",
+            "degree": "Integrated M.Tech",
+            "field": "Mathematics & Computing"
+          }
+        ],
+        "experience": [
+          {
+            "company": "Bain & Company",
+            "title": "Consultant"
+          }
+        ],
+        "id": "deepinder-goyal",
+        "name": "Deepinder Goyal",
+        "role": "Founder",
+        "city": "Gurugram",
+        "bio": "IIT Delhi graduate who was at Bain when he started Foodiebay in 2008, which became Zomato.",
+        "sources": [
+          {
+            "label": "Eternal: Deepinder Goyal",
+            "url": "https://www.eternal.com/investor-relations/governance/deepinder-goyal"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Zomato",
+        "url": "https://en.wikipedia.org/wiki/Zomato"
+      }
+    ]
+  },
+  {
+    "id": "nykaa",
+    "name": "Nykaa",
+    "domain": "nykaa.com",
+    "oneLiner": "Beauty and fashion e-commerce with its own stores",
+    "description": "Omnichannel beauty retailer plus Nykaa Fashion and in-house brands; listed in 2021.",
+    "sectors": [
+      "commerce",
+      "consumer"
+    ],
+    "stage": "public",
+    "founded": 2012,
+    "city": "Mumbai",
+    "lastRaise": "IPO (2021)",
+    "stack": [],
+    "whyWorkHere": "Profitable consumer internet company run by a founder from finance; strong brand and category depth.",
+    "founders": [
+      {
+        "links": {},
+        "interests": [
+          "beauty",
+          "retail",
+          "consumer brands"
+        ],
+        "education": [
+          {
+            "school": "IIM Ahmedabad",
+            "degree": "PGDM"
+          }
+        ],
+        "experience": [
+          {
+            "company": "Kotak Mahindra Capital",
+            "title": "Managing Director"
+          }
+        ],
+        "id": "falguni-nayar",
+        "name": "Falguni Nayar",
+        "role": "Founder & CEO",
+        "city": "Mumbai",
+        "bio": "IIM Ahmedabad alum who was MD of Kotak Mahindra Capital's investment banking and institutional equities arms before founding Nykaa in 2012.",
+        "sources": [
+          {
+            "label": "EY Entrepreneur of the Year 2019: Falguni Nayar",
+            "url": "https://www.ey.com/en_in/entrepreneur-of-the-year/winners-2019/falguni-nayar"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Nykaa",
+        "url": "https://en.wikipedia.org/wiki/Nykaa"
+      }
+    ]
+  },
+  {
+    "id": "lenskart",
+    "name": "Lenskart",
+    "domain": "lenskart.com",
+    "oneLiner": "Eyewear brand with its own factories and stores",
+    "description": "Designs, makes and sells eyewear online and through thousands of stores in India and abroad; listed in 2025.",
+    "sectors": [
+      "commerce",
+      "consumer",
+      "manufacturing"
+    ],
+    "stage": "public",
+    "founded": 2010,
+    "city": "Gurugram",
+    "lastRaise": "IPO (2025)",
+    "stack": [],
+    "whyWorkHere": "Vertically integrated: tech, manufacturing and retail under one roof.",
+    "founders": [
+      {
+        "links": {},
+        "interests": [
+          "retail",
+          "manufacturing",
+          "startups"
+        ],
+        "education": [
+          {
+            "school": "McGill University",
+            "degree": "B.Eng"
+          },
+          {
+            "school": "IIM Bangalore",
+            "degree": "Entrepreneurship programme"
+          }
+        ],
+        "experience": [
+          {
+            "company": "Microsoft",
+            "title": "Program Manager"
+          }
+        ],
+        "id": "peyush-bansal",
+        "name": "Peyush Bansal",
+        "role": "Co-founder & CEO",
+        "city": "Gurugram",
+        "bio": "McGill engineer who left a Program Manager role at Microsoft to return to India and build Lenskart.",
+        "sources": [
+          {
+            "label": "DNA: Peyush Bansal",
+            "url": "https://dnaindia.com/business/report-meet-man-who-studied-at-iim-quit-high-paying-job-at-microsoft-then-founded-a-unicorn-company-his-net-worth-3112830"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Lenskart",
+        "url": "https://en.wikipedia.org/wiki/Lenskart"
+      }
+    ]
+  },
+  {
+    "id": "phonepe",
+    "name": "PhonePe",
+    "domain": "phonepe.com",
+    "oneLiner": "India's largest UPI payments app",
+    "description": "UPI payments for hundreds of millions of users and merchants, plus insurance, lending, wealth (Share.Market) and Indus Appstore.",
+    "sectors": [
+      "fintech",
+      "consumer"
+    ],
+    "stage": "growth",
+    "founded": 2015,
+    "city": "Bengaluru",
+    "hiringUrl": "https://www.phonepe.com/careers/",
+    "stack": [
+      "Java",
+      "Kotlin",
+      "Android"
+    ],
+    "whyWorkHere": "Runs core national payments rails at extreme scale; engineering-led founders.",
+    "founders": [
+      {
+        "links": {},
+        "interests": [
+          "payments",
+          "fintech"
+        ],
+        "education": [
+          {
+            "school": "University of Arizona",
+            "degree": "MS",
+            "field": "Computer Science"
+          },
+          {
+            "school": "The Wharton School",
+            "degree": "MBA"
+          }
+        ],
+        "experience": [
+          {
+            "company": "Flipkart",
+            "title": "SVP Engineering"
+          }
+        ],
+        "id": "sameer-nigam",
+        "name": "Sameer Nigam",
+        "role": "Co-founder & CEO",
+        "city": "Bengaluru",
+        "bio": "Wharton MBA with a master's in computer science; SVP Engineering at Flipkart before co-founding PhonePe in 2015.",
+        "sources": [
+          {
+            "label": "Walmart: Sameer Nigam",
+            "url": "https://corporate.walmart.com/leadership/sameer-nigam"
+          }
+        ]
+      },
+      {
+        "links": {},
+        "interests": [
+          "payments",
+          "engineering",
+          "systems"
+        ],
+        "education": [
+          {
+            "school": "Purdue University"
+          }
+        ],
+        "experience": [
+          {
+            "company": "Flipkart"
+          }
+        ],
+        "id": "rahul-chari",
+        "name": "Rahul Chari",
+        "role": "Co-founder & CTO",
+        "city": "Bengaluru",
+        "bio": "Turned down IIT Bombay, studied in the US at Purdue, and worked with Sameer Nigam at Flipkart before co-founding PhonePe.",
+        "sources": [
+          {
+            "label": "YourStory: Rahul Chari (2019)",
+            "url": "https://yourstory.com/2019/12/techie-tuesday-flipkart-phonepe-rahul-chari-startups"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "PhonePe: About us",
+        "url": "https://www.phonepe.com/about-us/"
+      }
+    ]
+  },
+  {
+    "id": "ofbusiness",
+    "name": "OfBusiness",
+    "domain": "ofbusiness.com",
+    "oneLiner": "Raw-material procurement and credit for SMEs",
+    "description": "B2B platform supplying steel, chemicals and other inputs to small manufacturers, with lending through its NBFC Oxyzo; profitable.",
+    "sectors": [
+      "commerce",
+      "manufacturing",
+      "fintech"
+    ],
+    "stage": "growth",
+    "founded": 2015,
+    "city": "Gurugram",
+    "stack": [],
+    "whyWorkHere": "Profitable B2B commerce plus lending; a different problem from consumer apps.",
+    "founders": [
+      {
+        "links": {},
+        "interests": [
+          "manufacturing",
+          "sme",
+          "credit"
+        ],
+        "education": [
+          {
+            "school": "IIT Kharagpur"
+          },
+          {
+            "school": "ISB",
+            "degree": "MBA"
+          }
+        ],
+        "experience": [
+          {
+            "company": "McKinsey",
+            "title": "Consultant"
+          }
+        ],
+        "id": "asish-mohapatra",
+        "name": "Asish Mohapatra",
+        "role": "Co-founder & CEO",
+        "city": "Gurugram",
+        "bio": "IIT Kharagpur and ISB alum; met Ruchi Kalra at McKinsey and co-founded OfBusiness.",
+        "sources": [
+          {
+            "label": "OfBusiness: Team",
+            "url": "https://www.ofbusiness.com/about/team?tab=team"
+          }
+        ]
+      },
+      {
+        "links": {},
+        "interests": [
+          "credit",
+          "fintech",
+          "sme"
+        ],
+        "education": [
+          {
+            "school": "IIT Delhi",
+            "degree": "B.Tech"
+          },
+          {
+            "school": "ISB",
+            "degree": "MBA"
+          }
+        ],
+        "experience": [
+          {
+            "company": "McKinsey",
+            "title": "Partner"
+          }
+        ],
+        "id": "ruchi-kalra",
+        "name": "Ruchi Kalra",
+        "role": "Co-founder; CEO, Oxyzo",
+        "city": "Gurugram",
+        "bio": "IIT Delhi and ISB alum who spent eight years at McKinsey; co-founded OfBusiness and runs its lending arm Oxyzo.",
+        "sources": [
+          {
+            "label": "OfBusiness: Team",
+            "url": "https://www.ofbusiness.com/about/team?tab=team"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "OfBusiness: Team",
+        "url": "https://www.ofbusiness.com/about/team?tab=team"
+      }
+    ]
+  },
+  {
+    "id": "tracxn",
+    "name": "Tracxn",
+    "domain": "tracxn.com",
+    "oneLiner": "Data platform tracking startups and private markets",
+    "description": "Research platform covering millions of private companies for VCs, corporates and banks; listed in 2022.",
+    "sectors": [
+      "data",
+      "saas",
+      "ai"
+    ],
+    "stage": "public",
+    "founded": 2013,
+    "city": "Bengaluru",
+    "lastRaise": "IPO (2022)",
+    "stack": [],
+    "whyWorkHere": "Data and ML on messy real-world company data; useful to learn how the VC world sees startups.",
+    "founders": [
+      {
+        "links": {},
+        "interests": [
+          "venture capital",
+          "data"
+        ],
+        "education": [
+          {
+            "school": "IIT Bombay"
+          },
+          {
+            "school": "Stanford University",
+            "degree": "MBA"
+          }
+        ],
+        "experience": [
+          {
+            "company": "Sequoia Capital",
+            "title": "Investment analyst"
+          }
+        ],
+        "id": "neha-singh",
+        "name": "Neha Singh",
+        "role": "Co-founder, Chairperson & MD",
+        "city": "Bengaluru",
+        "bio": "IIT Bombay and Stanford alum who was an investor at Sequoia Capital before co-founding Tracxn.",
+        "sources": [
+          {
+            "label": "Inc42: Tracxn org chart",
+            "url": "https://inc42.com/features/org-chart-the-people-with-power-at-ipo-bound-tracxn/"
+          },
+          {
+            "label": "TechCrunch: Tracxn Series A (2015)",
+            "url": "https://techcrunch.com/2015/04/28/series-a-tracxn/"
+          }
+        ]
+      },
+      {
+        "links": {},
+        "interests": [
+          "venture capital",
+          "data"
+        ],
+        "education": [
+          {
+            "school": "IIT Kanpur",
+            "degree": "B.Tech",
+            "field": "Computer Science"
+          }
+        ],
+        "experience": [
+          {
+            "company": "Accel",
+            "title": "Investor"
+          }
+        ],
+        "id": "abhishek-goyal",
+        "name": "Abhishek Goyal",
+        "role": "Co-founder & Vice Chairman",
+        "city": "Bengaluru",
+        "bio": "IIT Kanpur computer science graduate who was at Accel before co-founding Tracxn; also an angel investor.",
+        "sources": [
+          {
+            "label": "Inc42: Tracxn org chart",
+            "url": "https://inc42.com/features/org-chart-the-people-with-power-at-ipo-bound-tracxn/"
+          },
+          {
+            "label": "TechCrunch: Tracxn Series A (2015)",
+            "url": "https://techcrunch.com/2015/04/28/series-a-tracxn/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "TechCrunch: Tracxn Series A (2015)",
+        "url": "https://techcrunch.com/2015/04/28/series-a-tracxn/"
+      }
+    ]
+  },
+  {
+    "id": "juspay",
+    "name": "Juspay",
+    "domain": "juspay.in",
+    "oneLiner": "Payments infrastructure behind India's checkouts and UPI apps",
+    "description": "Checkout SDKs and payment orchestration for large merchants and banks, plus the open-source Hyperswitch payments switch.",
+    "sectors": [
+      "fintech",
+      "devtools"
+    ],
+    "stage": "growth",
+    "founded": 2012,
+    "city": "Bengaluru",
+    "stack": [
+      "Haskell",
+      "PureScript",
+      "Rust"
+    ],
+    "whyWorkHere": "Functional programming in production and open-source payments infra.",
+    "founders": [
+      {
+        "links": {},
+        "interests": [
+          "payments",
+          "functional programming",
+          "open source"
+        ],
+        "education": [
+          {
+            "school": "College of Engineering, Guindy"
+          }
+        ],
+        "experience": [
+          {
+            "company": "Amazon",
+            "title": "Tech lead"
+          }
+        ],
+        "id": "vimal-kumar",
+        "name": "Vimal Kumar",
+        "role": "Founder & CEO",
+        "city": "Bengaluru",
+        "bio": "College of Engineering Guindy graduate who was a tech lead at Amazon before founding Juspay in 2012.",
+        "sources": [
+          {
+            "label": "StartupTalky: Vimal Kumar",
+            "url": "https://startuptalky.com/vimal-kumar-success-story/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "StartupTalky: Juspay",
+        "url": "https://startuptalky.com/juspay-success-story/"
+      }
+    ]
+  },
+  {
+    "id": "atlan",
+    "name": "Atlan",
+    "domain": "atlan.com",
+    "oneLiner": "Metadata and data-catalog platform for data teams",
+    "description": "Active metadata platform that helps data teams find, trust and govern data across their stack.",
+    "sectors": [
+      "data",
+      "saas",
+      "ai"
+    ],
+    "stage": "growth",
+    "founded": 2019,
+    "city": "Delhi",
+    "stack": [
+      "Python",
+      "React",
+      "Kubernetes"
+    ],
+    "whyWorkHere": "Global data-infra product built by an India-rooted team; remote-friendly.",
+    "founders": [
+      {
+        "links": {},
+        "interests": [
+          "data",
+          "data governance",
+          "women in tech"
+        ],
+        "education": [
+          {
+            "school": "Nanyang Technological University",
+            "degree": "B.Eng"
+          }
+        ],
+        "experience": [
+          {
+            "company": "SocialCops",
+            "title": "Co-founder"
+          }
+        ],
+        "id": "prukalpa-sankar",
+        "name": "Prukalpa Sankar",
+        "role": "Co-founder",
+        "city": "Singapore",
+        "bio": "NTU Singapore engineer who co-founded SocialCops with batchmate Varun Banka, then Atlan in 2019.",
+        "sources": [
+          {
+            "label": "NTU alumni: Bus ride led to a global data company",
+            "url": "https://www.ntu.edu.sg/alumni/alumni-stories-news/detail/ntu-bus-ride-led-to-global-data-company"
+          }
+        ]
+      },
+      {
+        "links": {},
+        "interests": [
+          "data",
+          "engineering"
+        ],
+        "education": [
+          {
+            "school": "Nanyang Technological University"
+          }
+        ],
+        "experience": [
+          {
+            "company": "SocialCops",
+            "title": "Co-founder"
+          }
+        ],
+        "id": "varun-banka",
+        "name": "Varun Banka",
+        "role": "Co-founder",
+        "city": "Delhi",
+        "bio": "NTU Singapore alum and co-founder of SocialCops; co-founded Atlan with Prukalpa Sankar.",
+        "sources": [
+          {
+            "label": "NTU alumni: Bus ride led to a global data company",
+            "url": "https://www.ntu.edu.sg/alumni/alumni-stories-news/detail/ntu-bus-ride-led-to-global-data-company"
+          },
+          {
+            "label": "TechCrunch: Atlan and SocialCops (2019)",
+            "url": "https://techcrunch.com/2019/07/01/atlan-socialcops/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "TechCrunch: Atlan and SocialCops (2019)",
+        "url": "https://techcrunch.com/2019/07/01/atlan-socialcops/"
+      }
+    ]
+  },
+  {
+    "id": "unacademy",
+    "name": "Unacademy",
+    "domain": "unacademy.com",
+    "oneLiner": "Live classes for competitive-exam prep",
+    "description": "Online test prep for UPSC, JEE, NEET and more through live classes by educators; also runs Graphy and the language app Airlearn.",
+    "sectors": [
+      "edtech",
+      "consumer"
+    ],
+    "stage": "growth",
+    "founded": 2015,
+    "city": "Bengaluru",
+    "stack": [
+      "Python",
+      "Django",
+      "React"
+    ],
+    "whyWorkHere": "Product and growth lessons from edtech's boom and correction.",
+    "founders": [
+      {
+        "links": {},
+        "interests": [
+          "education",
+          "consumer",
+          "design"
+        ],
+        "education": [
+          {
+            "school": "NMIMS Mumbai",
+            "degree": "B.Tech",
+            "field": "Computer Engineering"
+          }
+        ],
+        "experience": [],
+        "id": "gaurav-munjal",
+        "name": "Gaurav Munjal",
+        "role": "Co-founder & CEO",
+        "city": "Bengaluru",
+        "bio": "NMIMS computer engineering graduate who started Unacademy as a YouTube channel in 2010 and turned it into a company in 2015.",
+        "sources": [
+          {
+            "label": "DNA: Gaurav Munjal",
+            "url": "https://www.dnaindia.com/business/report-meet-man-who-turned-his-youtube-channel-into-rs-28000-crore-company-started-making-videos-for-3075172"
+          }
+        ]
+      },
+      {
+        "links": {},
+        "interests": [
+          "education",
+          "civil services"
+        ],
+        "education": [
+          {
+            "school": "AIIMS Delhi",
+            "degree": "MBBS"
+          }
+        ],
+        "experience": [],
+        "id": "roman-saini",
+        "name": "Roman Saini",
+        "role": "Co-founder",
+        "city": "Bengaluru",
+        "bio": "Cleared the AIIMS entrance at 16 and the civil services exam at 22, then resigned from the IAS to build Unacademy.",
+        "sources": [
+          {
+            "label": "DNA: Roman Saini",
+            "url": "https://dnaindia.com/education/report-meet-man-who-passed-aiims-exam-at-16-cracked-upsc-exam-at-22-later-resigned-as-ias-officer-to-build-3110065"
+          }
+        ]
+      },
+      {
+        "links": {},
+        "interests": [
+          "engineering",
+          "education"
+        ],
+        "education": [
+          {
+            "school": "MNNIT Allahabad",
+            "degree": "B.Tech"
+          }
+        ],
+        "experience": [],
+        "id": "hemesh-singh",
+        "name": "Hemesh Singh",
+        "role": "Co-founder & CTO",
+        "city": "Bengaluru",
+        "bio": "MNNIT Allahabad engineer; co-founded Unacademy and leads technology.",
+        "sources": [
+          {
+            "label": "Buildd: Hemesh Singh",
+            "url": "https://buildd.co/startup/founder-stories/hemesh-singh"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Unacademy",
+        "url": "https://en.wikipedia.org/wiki/Unacademy"
+      }
+    ]
+  },
+  {
+    "id": "physicswallah",
+    "name": "PhysicsWallah",
+    "domain": "pw.live",
+    "oneLiner": "Low-cost exam prep that grew out of a YouTube channel",
+    "description": "JEE and NEET prep through YouTube, an app and offline centres at prices far below the market; bootstrapped for years and listed in 2025.",
+    "sectors": [
+      "edtech",
+      "consumer"
+    ],
+    "stage": "public",
+    "founded": 2020,
+    "city": "Noida",
+    "lastRaise": "IPO (2025)",
+    "stack": [],
+    "whyWorkHere": "Built for Bharat at low price points; huge reach from frugal product decisions.",
+    "founders": [
+      {
+        "links": {},
+        "interests": [
+          "teaching",
+          "physics",
+          "affordable education"
+        ],
+        "education": [
+          {
+            "school": "Harcourt Butler Technical University",
+            "field": "Mechanical Engineering (dropped out)"
+          }
+        ],
+        "experience": [],
+        "id": "alakh-pandey",
+        "name": "Alakh Pandey",
+        "role": "Co-founder & CEO",
+        "city": "Noida",
+        "bio": "Left mechanical engineering at Harcourt Butler in Kanpur to teach; his YouTube channel became PhysicsWallah.",
+        "sources": [
+          {
+            "label": "YourStory: PhysicsWallah (2022)",
+            "url": "https://yourstory.com/2022/03/bootstrapped-edtech-startup-physicswallah-unicorn-youtube-channel"
+          }
+        ]
+      },
+      {
+        "links": {},
+        "interests": [
+          "edtech",
+          "product"
+        ],
+        "education": [
+          {
+            "school": "IIT BHU"
+          }
+        ],
+        "experience": [],
+        "id": "prateek-maheshwari",
+        "name": "Prateek Maheshwari",
+        "role": "Co-founder",
+        "city": "Noida",
+        "bio": "IIT BHU alum who had founded several startups before teaming up with Alakh Pandey to build the PhysicsWallah platform.",
+        "sources": [
+          {
+            "label": "YourStory: PhysicsWallah (2022)",
+            "url": "https://yourstory.com/2022/03/bootstrapped-edtech-startup-physicswallah-unicorn-youtube-channel"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Physics Wallah",
+        "url": "https://en.wikipedia.org/wiki/Physics_Wallah"
+      }
+    ]
+  },
+  {
+    "id": "fractal",
+    "name": "Fractal",
+    "domain": "fractal.ai",
+    "oneLiner": "Enterprise AI and analytics company",
+    "description": "AI, engineering and analytics for large global companies, plus AI products; listed in 2026 as India's first pure-play AI IPO.",
+    "sectors": [
+      "ai",
+      "data",
+      "saas"
+    ],
+    "stage": "public",
+    "founded": 2000,
+    "city": "Mumbai",
+    "lastRaise": "IPO (2026)",
+    "stack": [
+      "Python"
+    ],
+    "whyWorkHere": "Applied AI for Fortune 500 clients; founders also built Plaksha University.",
+    "founders": [
+      {
+        "links": {},
+        "interests": [
+          "ai",
+          "education",
+          "data"
+        ],
+        "education": [
+          {
+            "school": "IIT Delhi",
+            "degree": "B.Tech"
+          },
+          {
+            "school": "IIM Ahmedabad",
+            "degree": "PGP"
+          }
+        ],
+        "experience": [],
+        "id": "srikanth-velamakanni",
+        "name": "Srikanth Velamakanni",
+        "role": "Co-founder & Executive Vice-Chairman",
+        "city": "Mumbai",
+        "bio": "IIT Delhi and IIM Ahmedabad alum; co-founded Fractal in 2000 and is a founder and trustee of Plaksha University.",
+        "sources": [
+          {
+            "label": "Plaksha University: Srikanth Velamakanni",
+            "url": "https://plaksha.edu.in/team-details/srikanth-velamakanni"
+          }
+        ]
+      },
+      {
+        "links": {},
+        "interests": [
+          "ai",
+          "analytics"
+        ],
+        "education": [],
+        "experience": [],
+        "id": "pranay-agrawal",
+        "name": "Pranay Agrawal",
+        "role": "Co-founder & CEO",
+        "city": "Mumbai",
+        "bio": "Co-founded Fractal in 2000 and has led it as CEO since 2016.",
+        "sources": [
+          {
+            "label": "Wikipedia: Fractal Analytics",
+            "url": "https://en.wikipedia.org/wiki/Fractal_Analytics"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wikipedia: Fractal Analytics",
+        "url": "https://en.wikipedia.org/wiki/Fractal_Analytics"
       }
     ]
   }

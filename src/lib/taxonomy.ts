@@ -53,6 +53,18 @@ const SCHOOL_ALIASES: Record<string, string[]> = {
   "Carnegie Mellon University": ["cmu", "carnegie mellon", "carnegie mellon university"],
   "ETH Zurich": ["eth zurich", "eth"],
   "NTU Singapore": ["ntu", "nanyang technological university", "ntu singapore"],
+  "IIT Bhubaneswar": ["iit bhubaneswar", "iitbbs", "indian institute of technology bhubaneswar"],
+  "IIIT Allahabad": ["iiit allahabad", "iiita", "iiit-a", "indian institute of information technology allahabad"],
+  "MNNIT Allahabad": ["mnnit", "mnnit allahabad", "motilal nehru national institute of technology", "nit allahabad"],
+  "AIIMS Delhi": ["aiims", "aiims delhi", "aiims new delhi", "all india institute of medical sciences"],
+  "NMIMS Mumbai": ["nmims", "nmims mumbai", "narsee monjee institute of management studies"],
+  "College of Engineering, Guindy": ["ceg", "ceg guindy", "college of engineering guindy", "college of engineering, guindy", "anna university"],
+  "Harcourt Butler Technical University": ["hbtu", "hbti", "harcourt butler", "harcourt butler technical university"],
+  "UC Berkeley": ["uc berkeley", "berkeley", "university of california, berkeley", "university of california berkeley"],
+  "Princeton University": ["princeton", "princeton university"],
+  "Purdue University": ["purdue", "purdue university"],
+  "McGill University": ["mcgill", "mcgill university"],
+  "The Wharton School": ["wharton", "the wharton school", "wharton school"],
 };
 
 /** Canonical company names (for "both ex-X" matches). */

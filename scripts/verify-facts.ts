@@ -70,6 +70,16 @@ function variants(x: string): string[] {
   if (x === "The Wharton School") v.push("Wharton");
   if (x === "Carnegie Mellon University") v.push("Carnegie Mellon");
   if (x === "Stanford University") v.push("Stanford");
+  if (x === "MNNIT Allahabad") v.push("MNNIT", "Motilal Nehru");
+  if (x === "AIIMS Delhi") v.push("AIIMS", "All India Institute of Medical Sciences");
+  if (x === "NMIMS Mumbai") v.push("NMIMS");
+  if (x === "College of Engineering, Guindy") v.push("Guindy");
+  if (x === "Harcourt Butler Technical University") v.push("Harcourt Butler");
+  if (x === "Kotak Mahindra Capital") v.push("Kotak");
+  if (x === "Bain & Company") v.push("Bain");
+  if (x === "Sequoia Capital") v.push("Sequoia");
+  if (x === "UC Berkeley") v.push("Berkeley");
+  if (x === "IIT BHU") v.push("IIT (BHU)", "IIT-BHU");
   return v;
 }
 

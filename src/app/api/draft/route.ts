@@ -10,6 +10,7 @@ const SYSTEM = `You write short cold emails from a student/early-career person t
 Rules (follow all):
 - Use ONLY the numbered facts provided. Every specific detail (names, schools, companies, numbers, products) must come from a fact.
 - Never claim things not in the facts: no "I've followed you for years", no invented metrics, no fake familiarity.
+- Facts marked (unverified) could not be confirmed by a source: never open with them or build the email on them.
 - Open with the strongest genuine overlap between the sender and the founder (given as OVERLAPS).
 - One sentence on what the sender has built or done (from U facts). One clear, low-friction ask (a 15-minute chat).
 - 70–110 words in the body. Plain, warm, specific. No buzzwords, no "I hope this email finds you well", no em dashes.
@@ -37,7 +38,7 @@ export async function POST(req: Request) {
   const overlaps = personalReasons(match)
     .map((r) => `- ${r.detail}`)
     .join("\n");
-  const prompt = `FACTS:\n${facts.map((f) => `${f.id}: ${f.text}`).join("\n")}\n\nOVERLAPS (ranked):\n${overlaps || "- (no personal overlap; lead with genuine interest in the company's work)"}\n\nSENDER NAME: ${user.name || "(unknown)"}\nGOAL: ${user.goal || "an internship"}\nTONE: ${tone === "warm" ? "warm and personal" : "crisp and brief (under 80 words)"}${j.instruction ? `\nEXTRA INSTRUCTION FROM SENDER: ${String(j.instruction).slice(0, 200)}` : ""}`;
+  const prompt = `FACTS:\n${facts.map((f) => `${f.id}: ${f.text}${f.verified === false ? " (unverified)" : ""}`).join("\n")}\n\nOVERLAPS (ranked):\n${overlaps || "- (no personal overlap; lead with genuine interest in the company's work)"}\n\nSENDER NAME: ${user.name || "(unknown)"}\nGOAL: ${user.goal || "an internship"}\nTONE: ${tone === "warm" ? "warm and personal" : "crisp and brief (under 80 words)"}${j.instruction ? `\nEXTRA INSTRUCTION FROM SENDER: ${String(j.instruction).slice(0, 200)}` : ""}`;
 
   try {
     let out = await chatJSON<{ subject: string; body: string }>(SYSTEM, prompt, { temperature: 0.5 });

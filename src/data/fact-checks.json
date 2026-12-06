@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T16:08:36.202Z",
-  "total": 97,
-  "verified": 42,
+  "generatedAt": "2026-12-06T10:32:40.266Z",
+  "total": 151,
+  "verified": 151,
   "founders": {
     "harshil-mathur": {
       "checked": 2,
@@ -41,12 +41,13 @@
     },
     "abhinav-asthana": {
       "checked": 2,
-      "verified": 1,
+      "verified": 2,
       "facts": [
         {
           "fact": "BITS Pilani",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://yourstory.com/2017/07/techie-tuesdays-abhinav-asthana-postman"
         },
         {
           "fact": "Yahoo",
@@ -58,12 +59,13 @@
     },
     "ankit-sobti": {
       "checked": 2,
-      "verified": 1,
+      "verified": 2,
       "facts": [
         {
-          "fact": "BITS Pilani",
+          "fact": "Indian School of Business",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://inc42.com/person/ankit-sobti/"
         },
         {
           "fact": "Yahoo",
@@ -75,12 +77,13 @@
     },
     "abhijit-kane": {
       "checked": 2,
-      "verified": 1,
+      "verified": 2,
       "facts": [
         {
-          "fact": "BITS Pilani",
+          "fact": "BITS Hyderabad",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://yourstory.com/2019/11/abhijit-kane-startup-postman-vmware-walmart-labs-adobe"
         },
         {
           "fact": "Yahoo",
@@ -140,113 +143,133 @@
     },
     "lalit-keshre": {
       "checked": 2,
-      "verified": 0,
+      "verified": 2,
       "facts": [
         {
           "fact": "IIT Bombay",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
         },
         {
           "fact": "Flipkart",
           "kind": "company",
-          "verified": false
+          "verified": true,
+          "source": "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
         }
       ]
     },
     "harsh-jain-groww": {
       "checked": 2,
-      "verified": 0,
+      "verified": 2,
       "facts": [
         {
           "fact": "IIT Delhi",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
         },
         {
           "fact": "Flipkart",
           "kind": "company",
-          "verified": false
+          "verified": true,
+          "source": "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
         }
       ]
     },
     "neeraj-singh": {
       "checked": 2,
-      "verified": 0,
+      "verified": 2,
       "facts": [
         {
-          "fact": "IIT Delhi",
+          "fact": "ITM Gwalior",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
         },
         {
           "fact": "Flipkart",
           "kind": "company",
-          "verified": false
+          "verified": true,
+          "source": "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
         }
       ]
     },
     "ishan-bansal": {
       "checked": 2,
-      "verified": 0,
+      "verified": 2,
       "facts": [
         {
           "fact": "BITS Pilani",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
         },
         {
           "fact": "Flipkart",
           "kind": "company",
-          "verified": false
+          "verified": true,
+          "source": "https://groww.in/blog/about-groww-founders-journey-investors-and-more"
         }
       ]
     },
     "vivek-raghavan": {
-      "checked": 3,
-      "verified": 1,
+      "checked": 4,
+      "verified": 4,
       "facts": [
         {
           "fact": "IIT Delhi",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://www.indiaspeakersbureau.in/speakers/dr-vivek-raghavan"
         },
         {
           "fact": "Carnegie Mellon University",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://www.indiaspeakersbureau.in/speakers/dr-vivek-raghavan"
         },
         {
           "fact": "UIDAI (Aadhaar)",
           "kind": "company",
           "verified": true,
           "source": "https://en.wikipedia.org/wiki/Sarvam_AI"
+        },
+        {
+          "fact": "Magma Design Automation",
+          "kind": "company",
+          "verified": true,
+          "source": "https://www.indiaspeakersbureau.in/speakers/dr-vivek-raghavan"
         }
       ]
     },
     "pratyush-kumar": {
       "checked": 5,
-      "verified": 1,
+      "verified": 5,
       "facts": [
         {
           "fact": "IIT Bombay",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://www.digit.in/news/general/who-is-pratyush-kumar-how-sarvam-ai-is-outpacing-google-gemini-and-chatgpt-in-india-under-his-leadership.html"
         },
         {
           "fact": "ETH Zurich",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://www.digit.in/news/general/who-is-pratyush-kumar-how-sarvam-ai-is-outpacing-google-gemini-and-chatgpt-in-india-under-his-leadership.html"
         },
         {
           "fact": "IBM Research",
           "kind": "company",
-          "verified": false
+          "verified": true,
+          "source": "https://www.digit.in/news/general/who-is-pratyush-kumar-how-sarvam-ai-is-outpacing-google-gemini-and-chatgpt-in-india-under-his-leadership.html"
         },
         {
           "fact": "Microsoft Research",
           "kind": "company",
-          "verified": false
+          "verified": true,
+          "source": "https://www.digit.in/news/general/who-is-pratyush-kumar-how-sarvam-ai-is-outpacing-google-gemini-and-chatgpt-in-india-under-his-leadership.html"
         },
         {
           "fact": "AI4Bharat",
@@ -276,12 +299,13 @@
     },
     "tanmai-gopal": {
       "checked": 1,
-      "verified": 0,
+      "verified": 1,
       "facts": [
         {
           "fact": "IIT Madras",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://acr.iitm.ac.in/iitm_in_news/iit-madras-alumnus-and-techie-tanmai-gopal-on-launching-hasura-as-an-open-source-engine-reaching-100m-downloads-in-two-years"
         }
       ]
     },
@@ -291,13 +315,20 @@
       "facts": []
     },
     "krish-subramanian": {
-      "checked": 1,
-      "verified": 0,
+      "checked": 2,
+      "verified": 2,
       "facts": [
         {
-          "fact": "Zoho",
+          "fact": "Cognizant",
           "kind": "company",
-          "verified": false
+          "verified": true,
+          "source": "https://www.insightpartners.com/ideas/how-krish-subramanian-built-global-saas-unicorn-chargebee-out-of-india/"
+        },
+        {
+          "fact": "TCS",
+          "kind": "company",
+          "verified": true,
+          "source": "https://www.insightpartners.com/ideas/how-krish-subramanian-built-global-saas-unicorn-chargebee-out-of-india/"
         }
       ]
     },
@@ -363,55 +394,85 @@
     },
     "rohan-nayak": {
       "checked": 1,
-      "verified": 0,
+      "verified": 1,
       "facts": [
         {
-          "fact": "IIT Delhi",
+          "fact": "IIT Kharagpur",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://yourstory.com/2024/04/how-pocket-fm-cracked-audio-entertainment-rohan-nayak-interview"
         }
       ]
     },
     "prateek-dixit": {
-      "checked": 1,
-      "verified": 0,
+      "checked": 4,
+      "verified": 4,
       "facts": [
         {
-          "fact": "IIT Delhi",
+          "fact": "IIIT Allahabad",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://www.analyticsinsight.net/author/prateek-dixit"
+        },
+        {
+          "fact": "Flipkart",
+          "kind": "company",
+          "verified": true,
+          "source": "https://www.analyticsinsight.net/author/prateek-dixit"
+        },
+        {
+          "fact": "Grofers",
+          "kind": "company",
+          "verified": true,
+          "source": "https://www.analyticsinsight.net/author/prateek-dixit"
+        },
+        {
+          "fact": "Hike",
+          "kind": "company",
+          "verified": true,
+          "source": "https://www.analyticsinsight.net/author/prateek-dixit"
         }
       ]
     },
     "amrit-acharya": {
       "checked": 2,
-      "verified": 0,
+      "verified": 2,
       "facts": [
         {
           "fact": "IIT Madras",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://yourstory.com/2021/09/the-turning-point-zetwerk-saas-to-marketplace-b2b-unicorn"
         },
         {
           "fact": "ITC",
           "kind": "company",
-          "verified": false
+          "verified": true,
+          "source": "https://yourstory.com/2021/09/the-turning-point-zetwerk-saas-to-marketplace-b2b-unicorn"
         }
       ]
     },
     "srinath-ramakrishnan": {
-      "checked": 2,
-      "verified": 0,
+      "checked": 3,
+      "verified": 3,
       "facts": [
         {
           "fact": "IIT Madras",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://yourstory.com/2021/09/the-turning-point-zetwerk-saas-to-marketplace-b2b-unicorn"
         },
         {
           "fact": "ITC",
           "kind": "company",
-          "verified": false
+          "verified": true,
+          "source": "https://yourstory.com/2021/09/the-turning-point-zetwerk-saas-to-marketplace-b2b-unicorn"
+        },
+        {
+          "fact": "BlackBuck",
+          "kind": "company",
+          "verified": true,
+          "source": "https://yourstory.com/2021/09/the-turning-point-zetwerk-saas-to-marketplace-b2b-unicorn"
         }
       ]
     },
@@ -441,45 +502,61 @@
     },
     "abhinav-shashank": {
       "checked": 1,
-      "verified": 0,
-      "facts": [
-        {
-          "fact": "IIT Kanpur",
-          "kind": "school",
-          "verified": false
-        }
-      ]
-    },
-    "kanav-hasija": {
-      "checked": 1,
-      "verified": 0,
-      "facts": [
-        {
-          "fact": "IIT Kanpur",
-          "kind": "school",
-          "verified": false
-        }
-      ]
-    },
-    "sandeep-gupta": {
-      "checked": 1,
-      "verified": 0,
-      "facts": [
-        {
-          "fact": "IIT Kanpur",
-          "kind": "school",
-          "verified": false
-        }
-      ]
-    },
-    "pawan-chandana": {
-      "checked": 2,
       "verified": 1,
       "facts": [
         {
           "fact": "IIT Kharagpur",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://westbridgecap.com/people/founder/abhinav-shashank"
+        }
+      ]
+    },
+    "kanav-hasija": {
+      "checked": 2,
+      "verified": 2,
+      "facts": [
+        {
+          "fact": "IIT Kharagpur",
+          "kind": "school",
+          "verified": true,
+          "source": "https://westbridgecap.com/people/founder/kanav-hasija"
+        },
+        {
+          "fact": "University of New Hampshire",
+          "kind": "school",
+          "verified": true,
+          "source": "https://westbridgecap.com/people/founder/kanav-hasija"
+        }
+      ]
+    },
+    "sandeep-gupta": {
+      "checked": 2,
+      "verified": 2,
+      "facts": [
+        {
+          "fact": "IIM Ahmedabad",
+          "kind": "school",
+          "verified": true,
+          "source": "https://westbridgecap.com/people/founder/sandeep-gupta"
+        },
+        {
+          "fact": "Ingersoll Rand",
+          "kind": "company",
+          "verified": true,
+          "source": "https://westbridgecap.com/people/founder/sandeep-gupta"
+        }
+      ]
+    },
+    "pawan-chandana": {
+      "checked": 2,
+      "verified": 2,
+      "facts": [
+        {
+          "fact": "IIT Kharagpur",
+          "kind": "school",
+          "verified": true,
+          "source": "https://www.outlookbusiness.com/news/pawan-chandana-the-iit-graduate-who-left-isro-to-build-indias-first-private-orbital-rocket"
         },
         {
           "fact": "ISRO",
@@ -555,17 +632,19 @@
     },
     "ravish-naresh": {
       "checked": 2,
-      "verified": 0,
+      "verified": 2,
       "facts": [
         {
-          "fact": "IIT Kharagpur",
+          "fact": "IIT Bombay",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://surge.peakxv.com/companies/khatabook"
         },
         {
           "fact": "Housing.com",
           "kind": "company",
-          "verified": false
+          "verified": true,
+          "source": "https://surge.peakxv.com/companies/khatabook"
         }
       ]
     },
@@ -583,75 +662,85 @@
     },
     "naveen-tewari": {
       "checked": 3,
-      "verified": 0,
+      "verified": 3,
       "facts": [
         {
           "fact": "IIT Kanpur",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://iitk.ac.in/dora/profile/naveen-tewari"
         },
         {
           "fact": "Harvard Business School",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://iitk.ac.in/dora/profile/naveen-tewari"
         },
         {
           "fact": "McKinsey",
           "kind": "company",
-          "verified": false
+          "verified": true,
+          "source": "https://iitk.ac.in/dora/profile/naveen-tewari"
         }
       ]
     },
     "abhiraj-bhal": {
       "checked": 3,
-      "verified": 0,
+      "verified": 3,
       "facts": [
         {
           "fact": "IIT Kanpur",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://thebrandhopper.com/featured-startups/urban-company-story-history-business-model-funding-growth/"
         },
         {
           "fact": "IIM Ahmedabad",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://thebrandhopper.com/featured-startups/urban-company-story-history-business-model-funding-growth/"
         },
         {
           "fact": "Boston Consulting Group",
           "kind": "company",
-          "verified": false
+          "verified": true,
+          "source": "https://thebrandhopper.com/featured-startups/urban-company-story-history-business-model-funding-growth/"
         }
       ]
     },
     "varun-khaitan": {
       "checked": 2,
-      "verified": 0,
+      "verified": 2,
       "facts": [
         {
           "fact": "IIT Kanpur",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://iitk.ac.in/dora/profile/varun-khaitan"
         },
         {
           "fact": "Boston Consulting Group",
           "kind": "company",
-          "verified": false
+          "verified": true,
+          "source": "https://iitk.ac.in/dora/profile/varun-khaitan"
         }
       ]
     },
     "raghav-chandra": {
       "checked": 2,
-      "verified": 0,
+      "verified": 2,
       "facts": [
         {
-          "fact": "IIT Kanpur",
+          "fact": "UC Berkeley",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://thebrandhopper.com/featured-startups/urban-company-story-history-business-model-funding-growth/"
         },
         {
           "fact": "Twitter",
           "kind": "company",
-          "verified": false
+          "verified": true,
+          "source": "https://yourstory.com/2021/06/the-turning-point-home-services-startup-urban-company"
         }
       ]
     },
@@ -717,7 +806,7 @@
     },
     "vidit-aatrey": {
       "checked": 3,
-      "verified": 2,
+      "verified": 3,
       "facts": [
         {
           "fact": "IIT Delhi",
@@ -734,13 +823,14 @@
         {
           "fact": "InMobi",
           "kind": "company",
-          "verified": false
+          "verified": true,
+          "source": "https://www.outlookbusiness.com/start-up/taking-bharats-business-to-india-6594"
         }
       ]
     },
     "sanjeev-barnwal": {
       "checked": 2,
-      "verified": 1,
+      "verified": 2,
       "facts": [
         {
           "fact": "IIT Delhi",
@@ -751,34 +841,44 @@
         {
           "fact": "Sony",
           "kind": "company",
-          "verified": false
+          "verified": true,
+          "source": "https://yourstory.com/2019/07/techie-tuesday-sanjeev-barnwal-meesho-facebook"
         }
       ]
     },
     "aravind-sanka": {
-      "checked": 1,
-      "verified": 0,
+      "checked": 2,
+      "verified": 2,
       "facts": [
         {
-          "fact": "IIT Kharagpur",
+          "fact": "IIT Bhubaneswar",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://startuptalky.com/aravind-sanka-success-story/"
+        },
+        {
+          "fact": "Flipkart",
+          "kind": "company",
+          "verified": true,
+          "source": "https://startuptalky.com/aravind-sanka-success-story/"
         }
       ]
     },
     "pavan-guntupalli": {
       "checked": 2,
-      "verified": 0,
+      "verified": 2,
       "facts": [
         {
           "fact": "IIT Kharagpur",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://westbridgecap.com/people/founder/pavan-guntupalli"
         },
         {
           "fact": "Samsung",
           "kind": "company",
-          "verified": false
+          "verified": true,
+          "source": "https://westbridgecap.com/people/founder/pavan-guntupalli"
         }
       ]
     },
@@ -830,74 +930,490 @@
     },
     "anugrah-shrivastava": {
       "checked": 1,
-      "verified": 0,
+      "verified": 1,
       "facts": [
         {
           "fact": "IIT Kharagpur",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://www.entrepreneur.com/en-in/entrepreneurs/smallcase-is-a-new-way-of-investing-in-stock-market/345821"
         }
       ]
     },
     "rohan-gupta": {
       "checked": 1,
-      "verified": 0,
+      "verified": 1,
       "facts": [
         {
           "fact": "IIT Kharagpur",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://www.entrepreneur.com/en-in/entrepreneurs/smallcase-is-a-new-way-of-investing-in-stock-market/345821"
         }
       ]
     },
     "beerud-sheth": {
-      "checked": 4,
-      "verified": 0,
+      "checked": 5,
+      "verified": 5,
       "facts": [
         {
           "fact": "IIT Bombay",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://acr.iitbombay.org/awards/mr-beerud-sheth/"
         },
         {
           "fact": "MIT",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://acr.iitbombay.org/awards/mr-beerud-sheth/"
         },
         {
           "fact": "Elance",
           "kind": "company",
-          "verified": false
+          "verified": true,
+          "source": "https://acr.iitbombay.org/awards/mr-beerud-sheth/"
         },
         {
-          "fact": "Goldman Sachs",
+          "fact": "Citibank",
           "kind": "company",
-          "verified": false
+          "verified": true,
+          "source": "https://acr.iitbombay.org/awards/mr-beerud-sheth/"
+        },
+        {
+          "fact": "Merrill Lynch",
+          "kind": "company",
+          "verified": true,
+          "source": "https://acr.iitbombay.org/awards/mr-beerud-sheth/"
         }
       ]
     },
     "kavitha-subramanian": {
       "checked": 3,
-      "verified": 0,
+      "verified": 3,
       "facts": [
         {
           "fact": "IIT Bombay",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://www.zeebiz.com/zeebiz-exclusive/interviews/news-upstox-kavitha-subramanian-co-founder-on-fintech-future-growth-plans-ipo-equity-participation-investing-trend-financial-awareness-women-investors-267943"
         },
         {
           "fact": "The Wharton School",
           "kind": "school",
-          "verified": false
+          "verified": true,
+          "source": "https://www.zeebiz.com/zeebiz-exclusive/interviews/news-upstox-kavitha-subramanian-co-founder-on-fintech-future-growth-plans-ipo-equity-participation-investing-trend-financial-awareness-women-investors-267943"
         },
         {
           "fact": "McKinsey",
           "kind": "company",
-          "verified": false
+          "verified": true,
+          "source": "https://www.zeebiz.com/zeebiz-exclusive/interviews/news-upstox-kavitha-subramanian-co-founder-on-fintech-future-growth-plans-ipo-equity-participation-investing-trend-financial-awareness-women-investors-267943"
         }
       ]
     },
     "ravi-kumar-upstox": {
+      "checked": 0,
+      "verified": 0,
+      "facts": []
+    },
+    "sridhar-vembu": {
+      "checked": 3,
+      "verified": 3,
+      "facts": [
+        {
+          "fact": "IIT Madras",
+          "kind": "school",
+          "verified": true,
+          "source": "https://www.positioniseverything.net/sridhar-vembu-studied-at-princeton-before-building-zoho-in-india/"
+        },
+        {
+          "fact": "Princeton University",
+          "kind": "school",
+          "verified": true,
+          "source": "https://www.positioniseverything.net/sridhar-vembu-studied-at-princeton-before-building-zoho-in-india/"
+        },
+        {
+          "fact": "Qualcomm",
+          "kind": "company",
+          "verified": true,
+          "source": "https://www.positioniseverything.net/sridhar-vembu-studied-at-princeton-before-building-zoho-in-india/"
+        }
+      ]
+    },
+    "girish-mathrubootham": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "Zoho",
+          "kind": "company",
+          "verified": true,
+          "source": "https://www.freshworks.com/freshdesk/general/the-freshdesk-story-blog"
+        }
+      ]
+    },
+    "sriharsha-majety": {
+      "checked": 3,
+      "verified": 3,
+      "facts": [
+        {
+          "fact": "BITS Pilani",
+          "kind": "school",
+          "verified": true,
+          "source": "https://www.dnaindia.com/business/report-meet-sriharsha-majety-iim-alumnus-founder-and-ceo-of-rs-87500-crore-company-swiggy-bits-pilani-bundle-3027698"
+        },
+        {
+          "fact": "IIM Calcutta",
+          "kind": "school",
+          "verified": true,
+          "source": "https://www.dnaindia.com/business/report-meet-sriharsha-majety-iim-alumnus-founder-and-ceo-of-rs-87500-crore-company-swiggy-bits-pilani-bundle-3027698"
+        },
+        {
+          "fact": "Nomura",
+          "kind": "company",
+          "verified": true,
+          "source": "https://www.dnaindia.com/business/report-meet-sriharsha-majety-iim-alumnus-founder-and-ceo-of-rs-87500-crore-company-swiggy-bits-pilani-bundle-3027698"
+        }
+      ]
+    },
+    "nandan-reddy": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "BITS Pilani",
+          "kind": "school",
+          "verified": true,
+          "source": "https://www.outlookbusiness.com/topic/nandan-reddy"
+        }
+      ]
+    },
+    "deepinder-goyal": {
+      "checked": 2,
+      "verified": 2,
+      "facts": [
+        {
+          "fact": "IIT Delhi",
+          "kind": "school",
+          "verified": true,
+          "source": "https://www.eternal.com/investor-relations/governance/deepinder-goyal"
+        },
+        {
+          "fact": "Bain & Company",
+          "kind": "company",
+          "verified": true,
+          "source": "https://www.eternal.com/investor-relations/governance/deepinder-goyal"
+        }
+      ]
+    },
+    "falguni-nayar": {
+      "checked": 2,
+      "verified": 2,
+      "facts": [
+        {
+          "fact": "IIM Ahmedabad",
+          "kind": "school",
+          "verified": true,
+          "source": "https://www.ey.com/en_in/entrepreneur-of-the-year/winners-2019/falguni-nayar"
+        },
+        {
+          "fact": "Kotak Mahindra Capital",
+          "kind": "company",
+          "verified": true,
+          "source": "https://www.ey.com/en_in/entrepreneur-of-the-year/winners-2019/falguni-nayar"
+        }
+      ]
+    },
+    "peyush-bansal": {
+      "checked": 3,
+      "verified": 3,
+      "facts": [
+        {
+          "fact": "McGill University",
+          "kind": "school",
+          "verified": true,
+          "source": "https://dnaindia.com/business/report-meet-man-who-studied-at-iim-quit-high-paying-job-at-microsoft-then-founded-a-unicorn-company-his-net-worth-3112830"
+        },
+        {
+          "fact": "IIM Bangalore",
+          "kind": "school",
+          "verified": true,
+          "source": "https://dnaindia.com/business/report-meet-man-who-studied-at-iim-quit-high-paying-job-at-microsoft-then-founded-a-unicorn-company-his-net-worth-3112830"
+        },
+        {
+          "fact": "Microsoft",
+          "kind": "company",
+          "verified": true,
+          "source": "https://dnaindia.com/business/report-meet-man-who-studied-at-iim-quit-high-paying-job-at-microsoft-then-founded-a-unicorn-company-his-net-worth-3112830"
+        }
+      ]
+    },
+    "sameer-nigam": {
+      "checked": 3,
+      "verified": 3,
+      "facts": [
+        {
+          "fact": "University of Arizona",
+          "kind": "school",
+          "verified": true,
+          "source": "https://corporate.walmart.com/leadership/sameer-nigam"
+        },
+        {
+          "fact": "The Wharton School",
+          "kind": "school",
+          "verified": true,
+          "source": "https://corporate.walmart.com/leadership/sameer-nigam"
+        },
+        {
+          "fact": "Flipkart",
+          "kind": "company",
+          "verified": true,
+          "source": "https://corporate.walmart.com/leadership/sameer-nigam"
+        }
+      ]
+    },
+    "rahul-chari": {
+      "checked": 2,
+      "verified": 2,
+      "facts": [
+        {
+          "fact": "Purdue University",
+          "kind": "school",
+          "verified": true,
+          "source": "https://yourstory.com/2019/12/techie-tuesday-flipkart-phonepe-rahul-chari-startups"
+        },
+        {
+          "fact": "Flipkart",
+          "kind": "company",
+          "verified": true,
+          "source": "https://yourstory.com/2019/12/techie-tuesday-flipkart-phonepe-rahul-chari-startups"
+        }
+      ]
+    },
+    "asish-mohapatra": {
+      "checked": 3,
+      "verified": 3,
+      "facts": [
+        {
+          "fact": "IIT Kharagpur",
+          "kind": "school",
+          "verified": true,
+          "source": "https://www.ofbusiness.com/about/team?tab=team"
+        },
+        {
+          "fact": "ISB",
+          "kind": "school",
+          "verified": true,
+          "source": "https://www.ofbusiness.com/about/team?tab=team"
+        },
+        {
+          "fact": "McKinsey",
+          "kind": "company",
+          "verified": true,
+          "source": "https://www.ofbusiness.com/about/team?tab=team"
+        }
+      ]
+    },
+    "ruchi-kalra": {
+      "checked": 3,
+      "verified": 3,
+      "facts": [
+        {
+          "fact": "IIT Delhi",
+          "kind": "school",
+          "verified": true,
+          "source": "https://www.ofbusiness.com/about/team?tab=team"
+        },
+        {
+          "fact": "ISB",
+          "kind": "school",
+          "verified": true,
+          "source": "https://www.ofbusiness.com/about/team?tab=team"
+        },
+        {
+          "fact": "McKinsey",
+          "kind": "company",
+          "verified": true,
+          "source": "https://www.ofbusiness.com/about/team?tab=team"
+        }
+      ]
+    },
+    "neha-singh": {
+      "checked": 3,
+      "verified": 3,
+      "facts": [
+        {
+          "fact": "IIT Bombay",
+          "kind": "school",
+          "verified": true,
+          "source": "https://inc42.com/features/org-chart-the-people-with-power-at-ipo-bound-tracxn/"
+        },
+        {
+          "fact": "Stanford University",
+          "kind": "school",
+          "verified": true,
+          "source": "https://inc42.com/features/org-chart-the-people-with-power-at-ipo-bound-tracxn/"
+        },
+        {
+          "fact": "Sequoia Capital",
+          "kind": "company",
+          "verified": true,
+          "source": "https://inc42.com/features/org-chart-the-people-with-power-at-ipo-bound-tracxn/"
+        }
+      ]
+    },
+    "abhishek-goyal": {
+      "checked": 2,
+      "verified": 2,
+      "facts": [
+        {
+          "fact": "IIT Kanpur",
+          "kind": "school",
+          "verified": true,
+          "source": "https://inc42.com/features/org-chart-the-people-with-power-at-ipo-bound-tracxn/"
+        },
+        {
+          "fact": "Accel",
+          "kind": "company",
+          "verified": true,
+          "source": "https://inc42.com/features/org-chart-the-people-with-power-at-ipo-bound-tracxn/"
+        }
+      ]
+    },
+    "vimal-kumar": {
+      "checked": 2,
+      "verified": 2,
+      "facts": [
+        {
+          "fact": "College of Engineering, Guindy",
+          "kind": "school",
+          "verified": true,
+          "source": "https://startuptalky.com/vimal-kumar-success-story/"
+        },
+        {
+          "fact": "Amazon",
+          "kind": "company",
+          "verified": true,
+          "source": "https://startuptalky.com/vimal-kumar-success-story/"
+        }
+      ]
+    },
+    "prukalpa-sankar": {
+      "checked": 2,
+      "verified": 2,
+      "facts": [
+        {
+          "fact": "Nanyang Technological University",
+          "kind": "school",
+          "verified": true,
+          "source": "https://www.ntu.edu.sg/alumni/alumni-stories-news/detail/ntu-bus-ride-led-to-global-data-company"
+        },
+        {
+          "fact": "SocialCops",
+          "kind": "company",
+          "verified": true,
+          "source": "https://www.ntu.edu.sg/alumni/alumni-stories-news/detail/ntu-bus-ride-led-to-global-data-company"
+        }
+      ]
+    },
+    "varun-banka": {
+      "checked": 2,
+      "verified": 2,
+      "facts": [
+        {
+          "fact": "Nanyang Technological University",
+          "kind": "school",
+          "verified": true,
+          "source": "https://www.ntu.edu.sg/alumni/alumni-stories-news/detail/ntu-bus-ride-led-to-global-data-company"
+        },
+        {
+          "fact": "SocialCops",
+          "kind": "company",
+          "verified": true,
+          "source": "https://www.ntu.edu.sg/alumni/alumni-stories-news/detail/ntu-bus-ride-led-to-global-data-company"
+        }
+      ]
+    },
+    "gaurav-munjal": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "NMIMS Mumbai",
+          "kind": "school",
+          "verified": true,
+          "source": "https://www.dnaindia.com/business/report-meet-man-who-turned-his-youtube-channel-into-rs-28000-crore-company-started-making-videos-for-3075172"
+        }
+      ]
+    },
+    "roman-saini": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "AIIMS Delhi",
+          "kind": "school",
+          "verified": true,
+          "source": "https://dnaindia.com/education/report-meet-man-who-passed-aiims-exam-at-16-cracked-upsc-exam-at-22-later-resigned-as-ias-officer-to-build-3110065"
+        }
+      ]
+    },
+    "hemesh-singh": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "MNNIT Allahabad",
+          "kind": "school",
+          "verified": true,
+          "source": "https://buildd.co/startup/founder-stories/hemesh-singh"
+        }
+      ]
+    },
+    "alakh-pandey": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "Harcourt Butler Technical University",
+          "kind": "school",
+          "verified": true,
+          "source": "https://yourstory.com/2022/03/bootstrapped-edtech-startup-physicswallah-unicorn-youtube-channel"
+        }
+      ]
+    },
+    "prateek-maheshwari": {
+      "checked": 1,
+      "verified": 1,
+      "facts": [
+        {
+          "fact": "IIT BHU",
+          "kind": "school",
+          "verified": true,
+          "source": "https://yourstory.com/2022/03/bootstrapped-edtech-startup-physicswallah-unicorn-youtube-channel"
+        }
+      ]
+    },
+    "srikanth-velamakanni": {
+      "checked": 2,
+      "verified": 2,
+      "facts": [
+        {
+          "fact": "IIT Delhi",
+          "kind": "school",
+          "verified": true,
+          "source": "https://plaksha.edu.in/team-details/srikanth-velamakanni"
+        },
+        {
+          "fact": "IIM Ahmedabad",
+          "kind": "school",
+          "verified": true,
+          "source": "https://plaksha.edu.in/team-details/srikanth-velamakanni"
+        }
+      ]
+    },
+    "pranay-agrawal": {
       "checked": 0,
       "verified": 0,
       "facts": []
