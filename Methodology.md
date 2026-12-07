@@ -13,7 +13,7 @@
 
 Most cold emails fail for one of two reasons. They are generic ("I came across your profile"), or they are personal in a way that isn't true ("I've followed your journey for years"). A founder can spot both in a second. So I set one rule for the product: **every sentence it writes must be backed by a fact it can point to**, either from the user's CV or from the founder's public record. The name Overlap comes from that idea: the email is built from where the two backgrounds overlap, and nowhere else.
 
-[Add 2–3 lines from your own use of Mapped: what you noticed in its flow, what you liked, and what you would change.]
+Using Mapped, the flow is simple: add your background, get a ranked list of people with the reason each one is relevant, then review and send a drafted email to each. What I liked most is that the ranking explains itself, so the list feels earned rather than random. What I wanted more of was the same transparency in the email: why each line was written, and proof it was true before sending. That became Overlap's Receipts. Mapped is also built for investment banking, so the people pool had to be rebuilt from scratch for Indian startups.
 
 **What I built.** The full flow runs end to end on real data:
 
@@ -51,7 +51,7 @@ User data is saved in the browser first and synced to Postgres. A returning user
 2. Checks the company domain live with DNS: MX records (does it accept mail at all), the mail provider (Google Workspace, Microsoft 365, Zoho), SPF and DMARC.
 3. Combines the prior and the domain signals into a confidence score from 0 to 100, and shows each step in the UI.
 
-On the real sample, **all 63 founder domains accept mail**: 54 on Google Workspace, 5 on Microsoft 365, 4 on other providers. 63 have SPF and 61 have DMARC. The results are saved in `src/data/email-checks.json` and can be re-run with `scripts/check-emails.ts`.
+On the real sample, **all 46 company domains (covering all 86 founders) accept mail**: 37 on Google Workspace, 4 on Microsoft 365, 1 on Zoho and 4 on other providers. All 46 have SPF and 45 have DMARC. The results are saved in `src/data/email-checks.json` and can be re-run with `scripts/check-emails.ts`.
 
 **The honest limit.** DNS proves a domain accepts mail. It does **not** prove a mailbox exists. Every top guess today is `first@domain` at 60–69% confidence. That is a ranked guess, not a verified address, and the UI says so.
 
@@ -64,7 +64,7 @@ On the real sample, **all 63 founder domains accept mail**: 54 on Google Workspa
 
 I did not build SMTP probing myself. Port 25 is blocked on serverless platforms, and probing from a home or shared IP damages its reputation. Doing it at scale is exactly the job a verification vendor exists for.
 
-**Cost per 1,000 founders** (prices from late-2026 public pricing comparisons; to be confirmed on vendor pages):
+**Cost per 1,000 founders** (approximate, from vendors' public pricing; prices change often):
 
 | Approach | What you get | Cost per 1,000 founders |
 |---|---|---|
@@ -101,7 +101,7 @@ The score is normalised against a "perfect" overlap of 120. Shared school and co
 
 ## Tools and AI used
 
-- **Claude Code (Anthropic's agentic coding tool).** I used it to plan the architecture, scaffold and write much of the code, debug issues, and write the test scripts. I directed the product decisions, reviewed the code, and tested the flows. [Adjust to describe how you worked with it.]
+- **Claude Code (Anthropic's agentic coding tool).** I used it to plan the architecture, scaffold and write much of the code, debug issues, and write the test scripts. I directed the product decisions, reviewed the code, and tested the flows.
 - **In the product: `openai/gpt-oss-120b` on Groq's free tier,** an open-weight model (Apache 2.0). It handles CV extraction and drafting; `gpt-oss-20b` is the faster model. I started with Llama 3.3 70B, but Groq retired its Llama chat models during the build, so I switched. The LLM client works with any OpenAI-compatible endpoint, including a local Ollama with no key.
 - **Free tools:** Neon (free Postgres) and its CLI, PGlite (embedded Postgres for tests and keyless local runs), unpdf (CV text extraction), Node's DNS resolver (email checks), Wikipedia's public API (fact checks), and Vercel's free tier for hosting.
 - **No paid API keys are used.** All keys stay in environment variables, never in the repo.
@@ -120,7 +120,7 @@ startups.json ◀─────────────────────
 
 - **Next.js 16 (App Router) + TypeScript on Vercel:** one repo, one deploy, and server functions next to the UI.
 - **Tailwind CSS v4, Radix UI, Motion, dnd-kit:** fast to build an accessible, polished UI with.
-- **The startup database is a versioned JSON file** validated by a zod schema. At 32 companies, a file that diffs in git and is easy to review beats a database table. It moves to Postgres when it grows or needs a pipeline.
+- **The startup database is a versioned JSON file** validated by a zod schema. At 46 companies, a file that diffs in git and is easy to review beats a database table. It moves to Postgres when it grows or needs a pipeline.
 - **User data is local-first with cloud sync.** Every edit lands in the browser at once, so the UI never waits on the network. It then syncs to Neon Postgres through `/api/sync`. There are **no accounts**: each browser holds a random workspace token, and the server stores only its SHA-256 hash. A private restore link opens the same workspace elsewhere. Conflicts resolve last-write-wins per row by timestamp, and deletes are tombstones, so they reach other devices. The tables keep typed columns (status, sent_at, starts_at) for querying, plus the full JSON. Without `DATABASE_URL`, the app still runs, saving in the browser only.
 - **Calendar without OAuth.** "Add to Google Calendar" links and `.ics` files instead of calendar API access. Founders are never added as attendees.
 - **Sandboxed sending.** SMTP (a Gmail App Password) delivers only to an allow-list of the owner's addresses, and every founder domain is blocked on the server. Without SMTP, "Send" opens a Gmail draft addressed to the user.
@@ -130,7 +130,7 @@ startups.json ◀─────────────────────
 
 **Running it today: $0 a month.** It uses Vercel Hobby, Neon's free tier, Groq's free tier for an open-weight model, free DNS lookups, and the user's own Gmail for test sends.
 
-**At scale** (estimates; LLM prices from public listings, to be confirmed on Groq's pricing page):
+**At scale** (estimates; LLM prices from Groq's public listings, which change often):
 
 - **LLM.** One user who parses a CV and drafts 20 emails uses about 40k input and 9k output tokens. At roughly $0.33 per million input and $0.71 per million output tokens for gpt-oss-120b, that is **about $0.02 per active user**, or **about $20 per 1,000 active users**. Caching drafts and using the 20B model for extraction would cut this further.
 - **Database.** The free Neon tier is enough for thousands of users, since each workspace is a few KB. A paid plan becomes worthwhile at around 10k+ active users, and it is still small next to LLM costs.
@@ -172,4 +172,4 @@ startups.json ◀─────────────────────
 
 ---
 
-*Hours spent: [X]. Built with Claude Code as the primary coding tool.*
+*Hours spent: about 20. Built with Claude Code as the primary coding tool.*

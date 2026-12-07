@@ -8,6 +8,7 @@ const MAX_BYTES = 4 * 1024 * 1024;
 
 const SYSTEM = `You extract facts from a CV for a cold-email tool. Output JSON only.
 Never invent facts: if something is not in the CV, leave it empty. Keep strings short.
+Internships, part-time roles and freelance work all count as "experience" (e.g. "Intern at Razorpay" → {"company": "Razorpay", "title": "Intern"}).
 Schema:
 {
  "name": string, "email": string, "headline": string (one line, e.g. "Final-year CS student at IIT Roorkee"),
